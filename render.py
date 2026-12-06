@@ -95,10 +95,13 @@ def chiz(kun):
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
 
+    # Tarjima: oq + urg'u rangi aralashmasi, to'liq yorqin (o'qilishi oson)
+    uz_rang = tuple(int(255 * 0.55 + c * 0.45) for c in accent) + (255,)
+
     f_head = font("SemiBold", 34)
     f_num = font("SemiBold", 36)
-    f_en = font("Bold", 76)
-    f_uz = font("Regular", 50)
+    f_en = font("Bold", 78)
+    f_uz = font("Medium", 58)
 
     left, num_w, right = 110, 92, 110
     text_x = left + num_w
@@ -109,9 +112,9 @@ def chiz(kun):
     for p in iboralar:
         en = wrap(d, en_typo(p["en"]), f_en, max_w)
         uz = wrap(d, uz_typo(p["uz"]), f_uz, max_w)
-        h = len(en) * 92 + 16 + len(uz) * 66
+        h = len(en) * 94 + 18 + len(uz) * 74
         bloklar.append((en, uz, h))
-    gap = 78
+    gap = 84
     head_h = 120
     total = head_h + sum(b[2] for b in bloklar) + gap * (len(bloklar) - 1)
 
@@ -129,11 +132,11 @@ def chiz(kun):
         yy = y
         for line in en:
             d.text((text_x, yy), line, font=f_en, fill=(255, 255, 255, 255))
-            yy += 92
-        yy += 16
+            yy += 94
+        yy += 18
         for line in uz:
-            d.text((text_x, yy), line, font=f_uz, fill=(235, 235, 245, 165))
-            yy += 66
+            d.text((text_x, yy), line, font=f_uz, fill=uz_rang)
+            yy += 74
         y += h + gap
 
     img = Image.alpha_composite(img, layer).convert("RGB")

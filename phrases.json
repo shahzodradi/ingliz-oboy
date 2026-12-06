@@ -1,215 +1,665 @@
 {
-  "start_date": "2026-12-06",
-  "days": [
-    [
-      {"en": "How's it going?", "uz": "Ishlar qalay?"},
-      {"en": "Long time no see!", "uz": "Ko'rishmaganimizga ancha bo'ldi!"},
-      {"en": "Nice to meet you.", "uz": "Tanishganimdan xursandman."},
-      {"en": "What do you do for a living?", "uz": "Nima ish qilasiz?"},
-      {"en": "I'm on my way.", "uz": "Yo'ldaman, kelyapman."}
-    ],
-    [
-      {"en": "Let's get started.", "uz": "Qani, boshladik."},
-      {"en": "I'll get back to you.", "uz": "Sizga keyinroq javob beraman."},
-      {"en": "Can you give me a hand?", "uz": "Yordamlashib yuborasizmi?"},
-      {"en": "I'm running late.", "uz": "Kechikyapman."},
-      {"en": "It's up to you.", "uz": "O'zingiz hal qiling."}
-    ],
-    [
-      {"en": "I can't wait!", "uz": "Sabrim chidamayapti!"},
-      {"en": "That makes sense.", "uz": "Bu mantiqan to'g'ri."},
-      {"en": "I'm fed up with it.", "uz": "Bundan jonimga tegdi."},
-      {"en": "Take it easy.", "uz": "Xotirjam bo'ling."},
-      {"en": "Don't worry about it.", "uz": "Bunga qayg'urmang."}
-    ],
-    [
-      {"en": "Could you say that again?", "uz": "Yana bir bor aytib yuborolmaysizmi?"},
-      {"en": "What do you mean?", "uz": "Nima demoqchisiz?"},
-      {"en": "Do you mind if I sit here?", "uz": "Shu yerga o'tirsam maylimi?"},
-      {"en": "Let me think about it.", "uz": "O'ylab ko'ray."},
-      {"en": "Sorry to bother you.", "uz": "Bezovta qilganim uchun uzr."}
-    ],
-    [
-      {"en": "I overslept today.", "uz": "Bugun uxlab qolibman."},
-      {"en": "I'm starving.", "uz": "Qornim juda och."},
-      {"en": "Let's grab a coffee.", "uz": "Qahva ichib kelaylik."},
-      {"en": "I'm exhausted.", "uz": "Juda charchadim."},
-      {"en": "Make yourself at home.", "uz": "O'z uyingizdagidek bo'ling."}
-    ],
-    [
-      {"en": "In my opinion...", "uz": "Menimcha..."},
-      {"en": "I totally agree.", "uz": "To'liq qo'shilaman."},
-      {"en": "I'm not so sure.", "uz": "Unchalik ishonchim komil emas."},
-      {"en": "That's a good point.", "uz": "To'g'ri aytdingiz."},
-      {"en": "It's worth a try.", "uz": "Sinab ko'rishga arziydi."}
-    ],
-    [
-      {"en": "Practice makes perfect.", "uz": "Mashq qilgan mohir bo'ladi."},
-      {"en": "I'm getting better at it.", "uz": "Borgan sari yaxshi chiqyapti."},
-      {"en": "Step by step.", "uz": "Qadamma-qadam."},
-      {"en": "Never give up.", "uz": "Hech qachon taslim bo'lma."},
-      {"en": "Keep it up!", "uz": "Shunday davom et!"}
-    ],
-    [
-      {"en": "Can I call you back?", "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"},
-      {"en": "I'll text you later.", "uz": "Keyinroq yozaman."},
-      {"en": "You're breaking up.", "uz": "Ovozingiz uzilib qolyapti."},
-      {"en": "Hold on a second.", "uz": "Bir soniya kuting."},
-      {"en": "Keep in touch!", "uz": "Aloqani uzmaylik!"}
-    ],
-    [
-      {"en": "How much is it?", "uz": "Bu qancha turadi?"},
-      {"en": "It's too expensive.", "uz": "Bu juda qimmat."},
-      {"en": "Can I pay by card?", "uz": "Karta bilan to'lasam bo'ladimi?"},
-      {"en": "I'm just looking.", "uz": "Shunchaki ko'ryapman."},
-      {"en": "Keep the change.", "uz": "Qaytimi sizga."}
-    ],
-    [
-      {"en": "Where is the nearest metro?", "uz": "Eng yaqin metro qayerda?"},
-      {"en": "Is it far from here?", "uz": "Bu yerdan uzoqmi?"},
-      {"en": "I'm lost.", "uz": "Adashib qoldim."},
-      {"en": "Could you show me on the map?", "uz": "Xaritada ko'rsatib yuborolmaysizmi?"},
-      {"en": "Have a safe trip!", "uz": "Oq yo'l!"}
-    ],
-    [
-      {"en": "I'm on it.", "uz": "Hozir shug'ullanyapman."},
-      {"en": "Let's keep it simple.", "uz": "Oddiyroq qilaylik."},
-      {"en": "We're running out of time.", "uz": "Vaqtimiz tugab qolyapti."},
-      {"en": "Good job!", "uz": "Barakalla, zo'r ish!"},
-      {"en": "Let's call it a day.", "uz": "Bugunga yetar, tugatamiz."}
-    ],
-    [
-      {"en": "What are you up to?", "uz": "Nima qilyapsan?"},
-      {"en": "Are you free tonight?", "uz": "Bugun kechqurun bo'shmisan?"},
-      {"en": "Count me in!", "uz": "Men ham qo'shilaman!"},
-      {"en": "I owe you one.", "uz": "Yaxshiligingni qaytaraman."},
-      {"en": "No hard feelings.", "uz": "Ko'ngilga olma."}
-    ],
-    [
-      {"en": "If I were you...", "uz": "Sening o'rningda bo'lganimda..."},
-      {"en": "You'd better hurry.", "uz": "Shoshilganing ma'qul."},
-      {"en": "Better late than never.", "uz": "Kech bo'lsa ham, bo'lmaganidan yaxshi."},
-      {"en": "Don't take it personally.", "uz": "Buni o'zingizga olmang."},
-      {"en": "Think twice.", "uz": "Yaxshilab o'ylab ko'r."}
-    ],
-    [
-      {"en": "I don't have time right now.", "uz": "Hozir vaqtim yo'q."},
-      {"en": "See you in a bit.", "uz": "Hozir ko'rishamiz."},
-      {"en": "It's about time!", "uz": "Allaqachon vaqti bo'lgan edi!"},
-      {"en": "Just in time.", "uz": "Aynan o'z vaqtida."},
-      {"en": "Time flies!", "uz": "Vaqt uchib o'tyapti!"}
-    ],
-    [
-      {"en": "No way!", "uz": "Bo'lishi mumkin emas!"},
-      {"en": "You're kidding!", "uz": "Hazillashyapsanmi!"},
-      {"en": "That's awesome!", "uz": "Zo'r-ku!"},
-      {"en": "What a relief!", "uz": "Yengil tortdim!"},
-      {"en": "Good for you!", "uz": "Sen uchun xursandman!"}
-    ],
-    [
-      {"en": "Can I see the menu, please?", "uz": "Menyuni ko'rsam bo'ladimi?"},
-      {"en": "I'd like to order.", "uz": "Buyurtma bermoqchiman."},
-      {"en": "What do you recommend?", "uz": "Nimani tavsiya qilasiz?"},
-      {"en": "Can we get the bill?", "uz": "Hisobni olib keling."},
-      {"en": "It's on me.", "uz": "Bu safar men to'layman."}
-    ],
-    [
-      {"en": "I'm not feeling well.", "uz": "O'zimni yaxshi his qilmayapman."},
-      {"en": "Get well soon!", "uz": "Tezroq tuzalib keting!"},
-      {"en": "I need some rest.", "uz": "Biroz dam olishim kerak."},
-      {"en": "I'm in a good mood.", "uz": "Kayfiyatim yaxshi."},
-      {"en": "Cheer up!", "uz": "Boshingni ko'tar!"}
-    ],
-    [
-      {"en": "Sounds good to me.", "uz": "Menga ma'qul."},
-      {"en": "Why not?", "uz": "Nega endi yo'q?"},
-      {"en": "I'd rather not.", "uz": "Yaxshisi, kerak emas."},
-      {"en": "Let's agree to disagree.", "uz": "Har kim o'z fikrida qolaylik."},
-      {"en": "Fair enough.", "uz": "Mayli, to'g'ri."}
-    ],
-    [
-      {"en": "I'm working on it.", "uz": "Ustida ishlayapman."},
-      {"en": "I'm into video editing.", "uz": "Video montajga qiziqaman."},
-      {"en": "My goal is to...", "uz": "Mening maqsadim — ..."},
-      {"en": "I've been learning English for a year.", "uz": "Bir yildan beri ingliz tilini o'rganyapman."},
-      {"en": "I'm proud of myself.", "uz": "O'zimdan faxrlanaman."}
-    ],
-    [
-      {"en": "Piece of cake.", "uz": "Juda oson, gap yo'q."},
-      {"en": "Break a leg!", "uz": "Omad! (chiqishdan oldin)"},
-      {"en": "Hit the road.", "uz": "Yo'lga chiqmoq."},
-      {"en": "Under the weather.", "uz": "Biroz betob."},
-      {"en": "Once in a blue moon.", "uz": "Juda kamdan-kam."}
-    ],
-    [
-      {"en": "What time works for you?", "uz": "Sizga qaysi vaqt qulay?"},
-      {"en": "Let's meet at six.", "uz": "Soat oltida uchrashamiz."},
-      {"en": "Something came up.", "uz": "Bir ish chiqib qoldi."},
-      {"en": "Can we reschedule?", "uz": "Boshqa vaqtga ko'chirsak bo'ladimi?"},
-      {"en": "I'll be there.", "uz": "Albatta boraman."}
-    ],
-    [
-      {"en": "I really appreciate it.", "uz": "Bundan juda minnatdorman."},
-      {"en": "Thanks a lot!", "uz": "Katta rahmat!"},
-      {"en": "My bad.", "uz": "Mening aybim."},
-      {"en": "It won't happen again.", "uz": "Boshqa takrorlanmaydi."},
-      {"en": "You're welcome.", "uz": "Arzimaydi."}
-    ],
-    [
-      {"en": "My phone is dead.", "uz": "Telefonimning quvvati tugadi."},
-      {"en": "What's the Wi-Fi password?", "uz": "Wi-Fi paroli qanaqa?"},
-      {"en": "Send me the link.", "uz": "Havolani yuborib yubor."},
-      {"en": "It's not working.", "uz": "Bu ishlamayapti."},
-      {"en": "Let me check.", "uz": "Hozir tekshirib ko'ray."}
-    ],
-    [
-      {"en": "You can do it!", "uz": "Sen uddalaysan!"},
-      {"en": "Believe in yourself.", "uz": "O'zingga ishon."},
-      {"en": "Dream big.", "uz": "Katta orzu qil."},
-      {"en": "Every day is a new chance.", "uz": "Har bir kun — yangi imkoniyat."},
-      {"en": "Small steps every day.", "uz": "Har kuni kichik qadamlar."}
-    ],
-    [
-      {"en": "It's freezing today.", "uz": "Bugun qattiq sovuq."},
-      {"en": "It's pouring outside.", "uz": "Tashqarida jala quyyapti."},
-      {"en": "What's the weather like?", "uz": "Havo qanaqa?"},
-      {"en": "It's getting dark.", "uz": "Qorong'i tushyapti."},
-      {"en": "I love this weather.", "uz": "Bunaqa havoni yaxshi ko'raman."}
-    ],
-    [
-      {"en": "I got it.", "uz": "Tushundim."},
-      {"en": "I didn't catch that.", "uz": "Eshitmay qoldim."},
-      {"en": "What does this word mean?", "uz": "Bu so'z nimani anglatadi?"},
-      {"en": "How do you say it in English?", "uz": "Buni inglizcha qanday aytiladi?"},
-      {"en": "Could you speak more slowly?", "uz": "Sekinroq gapira olasizmi?"}
-    ],
-    [
-      {"en": "I'm home!", "uz": "Uyga keldim!"},
-      {"en": "Dinner is ready.", "uz": "Kechki ovqat tayyor."},
-      {"en": "Turn off the lights.", "uz": "Chiroqni o'chir."},
-      {"en": "I'll do the dishes.", "uz": "Idishlarni men yuvaman."},
-      {"en": "Sleep tight!", "uz": "Yaxshi uxla!"}
-    ],
-    [
-      {"en": "Let's get down to business.", "uz": "Qani, asosiy masalaga o'taylik."},
-      {"en": "What's the deadline?", "uz": "Muddati qachon?"},
-      {"en": "I'll send it by tomorrow.", "uz": "Ertagacha yuboraman."},
-      {"en": "Can you double-check it?", "uz": "Yana bir tekshirib ko'rasizmi?"},
-      {"en": "Thanks for your patience.", "uz": "Sabr qilganingiz uchun rahmat."}
-    ],
-    [
-      {"en": "I've made up my mind.", "uz": "Qarorimni qildim."},
-      {"en": "I changed my mind.", "uz": "Fikrimni o'zgartirdim."},
-      {"en": "It's now or never.", "uz": "Hozir bo'lmasa, hech qachon."},
-      {"en": "Let's give it a shot.", "uz": "Bir urinib ko'raylik."},
-      {"en": "What do you think?", "uz": "Sen nima deysan?"}
-    ],
-    [
-      {"en": "I have to go.", "uz": "Ketishim kerak."},
-      {"en": "Take care!", "uz": "O'zingni ehtiyot qil!"},
-      {"en": "Catch you later!", "uz": "Keyin ko'rishamiz!"},
-      {"en": "Have a nice day!", "uz": "Kuningiz yaxshi o'tsin!"},
-      {"en": "It was great talking to you.", "uz": "Suhbatlashganimdan xursand bo'ldim."}
-    ]
+ "start_date": "2026-12-06",
+ "days": [
+  [
+   {
+    "en": "How's it going?",
+    "uz": "Ishlar qalay?"
+   },
+   {
+    "en": "Long time no see!",
+    "uz": "Ko'rishmaganimizga ancha bo'ldi!"
+   },
+   {
+    "en": "Nice to meet you.",
+    "uz": "Tanishganimdan xursandman."
+   },
+   {
+    "en": "What do you do for a living?",
+    "uz": "Nima ish qilasiz?"
+   },
+   {
+    "en": "I'm on my way.",
+    "uz": "Yo'ldaman, kelyapman."
+   }
+  ],
+  [
+   {
+    "en": "Let's get started.",
+    "uz": "Qani, boshladik."
+   },
+   {
+    "en": "I'll get back to you.",
+    "uz": "Sizga keyinroq javob beraman."
+   },
+   {
+    "en": "Can you give me a hand?",
+    "uz": "Yordamlashib yuborasizmi?"
+   },
+   {
+    "en": "I'm running late.",
+    "uz": "Kechikyapman."
+   },
+   {
+    "en": "It's up to you.",
+    "uz": "O'zingiz hal qiling."
+   }
+  ],
+  [
+   {
+    "en": "I can't wait!",
+    "uz": "Sabrim chidamayapti!"
+   },
+   {
+    "en": "That makes sense.",
+    "uz": "Bu mantiqan to'g'ri."
+   },
+   {
+    "en": "I'm fed up with it.",
+    "uz": "Bundan jonimga tegdi."
+   },
+   {
+    "en": "Take it easy.",
+    "uz": "Xotirjam bo'ling."
+   },
+   {
+    "en": "Don't worry about it.",
+    "uz": "Bunga qayg'urmang."
+   }
+  ],
+  [
+   {
+    "en": "Could you say that again?",
+    "uz": "Yana bir bor aytib yuborolmaysizmi?"
+   },
+   {
+    "en": "What do you mean?",
+    "uz": "Nima demoqchisiz?"
+   },
+   {
+    "en": "Do you mind if I sit here?",
+    "uz": "Shu yerga o'tirsam maylimi?"
+   },
+   {
+    "en": "Let me think about it.",
+    "uz": "O'ylab ko'ray."
+   },
+   {
+    "en": "Sorry to bother you.",
+    "uz": "Bezovta qilganim uchun uzr."
+   }
+  ],
+  [
+   {
+    "en": "I overslept today.",
+    "uz": "Bugun uxlab qolibman."
+   },
+   {
+    "en": "I'm starving.",
+    "uz": "Qornim juda och."
+   },
+   {
+    "en": "Let's grab a coffee.",
+    "uz": "Qahva ichib kelaylik."
+   },
+   {
+    "en": "I'm exhausted.",
+    "uz": "Juda charchadim."
+   },
+   {
+    "en": "Make yourself at home.",
+    "uz": "O'z uyingizdagidek bo'ling."
+   }
+  ],
+  [
+   {
+    "en": "In my opinion...",
+    "uz": "Menimcha..."
+   },
+   {
+    "en": "I totally agree.",
+    "uz": "To'liq qo'shilaman."
+   },
+   {
+    "en": "I'm not so sure.",
+    "uz": "Unchalik ishonchim komil emas."
+   },
+   {
+    "en": "That's a good point.",
+    "uz": "To'g'ri aytdingiz."
+   },
+   {
+    "en": "It's worth a try.",
+    "uz": "Sinab ko'rishga arziydi."
+   }
+  ],
+  [
+   {
+    "en": "I practice every day.",
+    "uz": "Har kuni mashq qilaman."
+   },
+   {
+    "en": "I'm getting better at it.",
+    "uz": "Borgan sari yaxshi chiqyapti."
+   },
+   {
+    "en": "Step by step.",
+    "uz": "Qadamma-qadam."
+   },
+   {
+    "en": "Never give up.",
+    "uz": "Hech qachon taslim bo'lma."
+   },
+   {
+    "en": "Keep it up!",
+    "uz": "Shunday davom et!"
+   }
+  ],
+  [
+   {
+    "en": "Can I call you back?",
+    "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
+   },
+   {
+    "en": "I'll text you later.",
+    "uz": "Keyinroq yozaman."
+   },
+   {
+    "en": "You're breaking up.",
+    "uz": "Ovozingiz uzilib qolyapti."
+   },
+   {
+    "en": "Hold on a second.",
+    "uz": "Bir soniya kuting."
+   },
+   {
+    "en": "Keep in touch!",
+    "uz": "Aloqani uzmaylik!"
+   }
+  ],
+  [
+   {
+    "en": "How much is it?",
+    "uz": "Bu qancha turadi?"
+   },
+   {
+    "en": "It's too expensive.",
+    "uz": "Bu juda qimmat."
+   },
+   {
+    "en": "Can I pay by card?",
+    "uz": "Karta bilan to'lasam bo'ladimi?"
+   },
+   {
+    "en": "I'm just looking.",
+    "uz": "Shunchaki ko'ryapman."
+   },
+   {
+    "en": "Keep the change.",
+    "uz": "Qaytimi sizga."
+   }
+  ],
+  [
+   {
+    "en": "Where is the nearest metro?",
+    "uz": "Eng yaqin metro qayerda?"
+   },
+   {
+    "en": "Is it far from here?",
+    "uz": "Bu yerdan uzoqmi?"
+   },
+   {
+    "en": "I'm lost.",
+    "uz": "Adashib qoldim."
+   },
+   {
+    "en": "Could you show me on the map?",
+    "uz": "Xaritada ko'rsatib yuborolmaysizmi?"
+   },
+   {
+    "en": "Have a safe trip!",
+    "uz": "Oq yo'l!"
+   }
+  ],
+  [
+   {
+    "en": "I'm on it.",
+    "uz": "Hozir shug'ullanyapman."
+   },
+   {
+    "en": "Let's keep it simple.",
+    "uz": "Oddiyroq qilaylik."
+   },
+   {
+    "en": "We're running out of time.",
+    "uz": "Vaqtimiz tugab qolyapti."
+   },
+   {
+    "en": "Good job!",
+    "uz": "Barakalla, zo'r ish!"
+   },
+   {
+    "en": "I'm done.",
+    "uz": "Tugatdim."
+   }
+  ],
+  [
+   {
+    "en": "What are you up to?",
+    "uz": "Nima qilyapsan?"
+   },
+   {
+    "en": "Are you free tonight?",
+    "uz": "Bugun kechqurun bo'shmisan?"
+   },
+   {
+    "en": "Count me in!",
+    "uz": "Men ham qo'shilaman!"
+   },
+   {
+    "en": "Where are you?",
+    "uz": "Qayerdasan?"
+   },
+   {
+    "en": "Never mind.",
+    "uz": "Mayli, hechqisi yo'q."
+   }
+  ],
+  [
+   {
+    "en": "What happened?",
+    "uz": "Nima bo'ldi?"
+   },
+   {
+    "en": "Are you sure?",
+    "uz": "Aniqmi? Ishonchingiz komilmi?"
+   },
+   {
+    "en": "Hurry up!",
+    "uz": "Tezroq bo'l!"
+   },
+   {
+    "en": "Be careful!",
+    "uz": "Ehtiyot bo'l!"
+   },
+   {
+    "en": "Calm down.",
+    "uz": "Tinchlan."
+   }
+  ],
+  [
+   {
+    "en": "I don't have time right now.",
+    "uz": "Hozir vaqtim yo'q."
+   },
+   {
+    "en": "See you in a bit.",
+    "uz": "Hozir ko'rishamiz."
+   },
+   {
+    "en": "What time is it?",
+    "uz": "Soat necha bo'ldi?"
+   },
+   {
+    "en": "Just in time.",
+    "uz": "Aynan o'z vaqtida."
+   },
+   {
+    "en": "Time flies!",
+    "uz": "Vaqt uchib o'tyapti!"
+   }
+  ],
+  [
+   {
+    "en": "No way!",
+    "uz": "Bo'lishi mumkin emas!"
+   },
+   {
+    "en": "You're kidding!",
+    "uz": "Hazillashyapsanmi!"
+   },
+   {
+    "en": "That's awesome!",
+    "uz": "Zo'r-ku!"
+   },
+   {
+    "en": "What a relief!",
+    "uz": "Yengil tortdim!"
+   },
+   {
+    "en": "Good for you!",
+    "uz": "Sen uchun xursandman!"
+   }
+  ],
+  [
+   {
+    "en": "Can I see the menu, please?",
+    "uz": "Menyuni ko'rsam bo'ladimi?"
+   },
+   {
+    "en": "I'd like to order.",
+    "uz": "Buyurtma bermoqchiman."
+   },
+   {
+    "en": "What do you recommend?",
+    "uz": "Nimani tavsiya qilasiz?"
+   },
+   {
+    "en": "Can we get the bill?",
+    "uz": "Hisobni olib keling."
+   },
+   {
+    "en": "It's on me.",
+    "uz": "Bu safar men to'layman."
+   }
+  ],
+  [
+   {
+    "en": "I'm not feeling well.",
+    "uz": "O'zimni yaxshi his qilmayapman."
+   },
+   {
+    "en": "Get well soon!",
+    "uz": "Tezroq tuzalib keting!"
+   },
+   {
+    "en": "I need some rest.",
+    "uz": "Biroz dam olishim kerak."
+   },
+   {
+    "en": "I'm in a good mood.",
+    "uz": "Kayfiyatim yaxshi."
+   },
+   {
+    "en": "Cheer up!",
+    "uz": "Boshingni ko'tar!"
+   }
+  ],
+  [
+   {
+    "en": "Sounds good to me.",
+    "uz": "Menga ma'qul."
+   },
+   {
+    "en": "Why not?",
+    "uz": "Nega endi yo'q?"
+   },
+   {
+    "en": "I'd rather not.",
+    "uz": "Yaxshisi, kerak emas."
+   },
+   {
+    "en": "I don't think so.",
+    "uz": "Menimcha, unday emas."
+   },
+   {
+    "en": "Fair enough.",
+    "uz": "Mayli, to'g'ri."
+   }
+  ],
+  [
+   {
+    "en": "Where are you from?",
+    "uz": "Qayerdansiz?"
+   },
+   {
+    "en": "Where do you live?",
+    "uz": "Qayerda yashaysiz?"
+   },
+   {
+    "en": "I live in Tashkent.",
+    "uz": "Toshkentda yashayman."
+   },
+   {
+    "en": "How old are you?",
+    "uz": "Necha yoshdasiz?"
+   },
+   {
+    "en": "I'm learning English.",
+    "uz": "Ingliz tilini o'rganyapman."
+   }
+  ],
+  [
+   {
+    "en": "Of course!",
+    "uz": "Albatta!"
+   },
+   {
+    "en": "Me too.",
+    "uz": "Men ham."
+   },
+   {
+    "en": "Not yet.",
+    "uz": "Hali emas."
+   },
+   {
+    "en": "Let's go!",
+    "uz": "Ketdik!"
+   },
+   {
+    "en": "Wait for me.",
+    "uz": "Meni kutib tur."
+   }
+  ],
+  [
+   {
+    "en": "What time works for you?",
+    "uz": "Sizga qaysi vaqt qulay?"
+   },
+   {
+    "en": "Let's meet at six.",
+    "uz": "Soat oltida uchrashamiz."
+   },
+   {
+    "en": "Something came up.",
+    "uz": "Bir ish chiqib qoldi."
+   },
+   {
+    "en": "Can we reschedule?",
+    "uz": "Boshqa vaqtga ko'chirsak bo'ladimi?"
+   },
+   {
+    "en": "I'll be there.",
+    "uz": "Albatta boraman."
+   }
+  ],
+  [
+   {
+    "en": "I really appreciate it.",
+    "uz": "Bundan juda minnatdorman."
+   },
+   {
+    "en": "Thanks a lot!",
+    "uz": "Katta rahmat!"
+   },
+   {
+    "en": "My bad.",
+    "uz": "Mening aybim."
+   },
+   {
+    "en": "It won't happen again.",
+    "uz": "Boshqa takrorlanmaydi."
+   },
+   {
+    "en": "You're welcome.",
+    "uz": "Arzimaydi."
+   }
+  ],
+  [
+   {
+    "en": "My phone is dead.",
+    "uz": "Telefonimning quvvati tugadi."
+   },
+   {
+    "en": "What's the Wi-Fi password?",
+    "uz": "Wi-Fi paroli qanaqa?"
+   },
+   {
+    "en": "Send me the link.",
+    "uz": "Havolani yuborib yubor."
+   },
+   {
+    "en": "It's not working.",
+    "uz": "Bu ishlamayapti."
+   },
+   {
+    "en": "Let me check.",
+    "uz": "Hozir tekshirib ko'ray."
+   }
+  ],
+  [
+   {
+    "en": "You can do it!",
+    "uz": "Sen uddalaysan!"
+   },
+   {
+    "en": "Believe in yourself.",
+    "uz": "O'zingga ishon."
+   },
+   {
+    "en": "I'll do my best.",
+    "uz": "Qo'limdan kelganini qilaman."
+   },
+   {
+    "en": "Every day is a new chance.",
+    "uz": "Har bir kun — yangi imkoniyat."
+   },
+   {
+    "en": "Small steps every day.",
+    "uz": "Har kuni kichik qadamlar."
+   }
+  ],
+  [
+   {
+    "en": "It's freezing today.",
+    "uz": "Bugun qattiq sovuq."
+   },
+   {
+    "en": "It's pouring outside.",
+    "uz": "Tashqarida jala quyyapti."
+   },
+   {
+    "en": "What's the weather like?",
+    "uz": "Havo qanaqa?"
+   },
+   {
+    "en": "It's getting dark.",
+    "uz": "Qorong'i tushyapti."
+   },
+   {
+    "en": "I love this weather.",
+    "uz": "Bunaqa havoni yaxshi ko'raman."
+   }
+  ],
+  [
+   {
+    "en": "I got it.",
+    "uz": "Tushundim."
+   },
+   {
+    "en": "I didn't catch that.",
+    "uz": "Eshitmay qoldim."
+   },
+   {
+    "en": "What does this word mean?",
+    "uz": "Bu so'z nimani anglatadi?"
+   },
+   {
+    "en": "How do you say it in English?",
+    "uz": "Buni inglizcha qanday aytiladi?"
+   },
+   {
+    "en": "Could you speak more slowly?",
+    "uz": "Sekinroq gapira olasizmi?"
+   }
+  ],
+  [
+   {
+    "en": "I'm home!",
+    "uz": "Uyga keldim!"
+   },
+   {
+    "en": "Dinner is ready.",
+    "uz": "Kechki ovqat tayyor."
+   },
+   {
+    "en": "Turn off the lights.",
+    "uz": "Chiroqni o'chir."
+   },
+   {
+    "en": "I'll do the dishes.",
+    "uz": "Idishlarni men yuvaman."
+   },
+   {
+    "en": "Sleep tight!",
+    "uz": "Yaxshi uxla!"
+   }
+  ],
+  [
+   {
+    "en": "Are you ready?",
+    "uz": "Tayyormisiz?"
+   },
+   {
+    "en": "What's the deadline?",
+    "uz": "Muddati qachon?"
+   },
+   {
+    "en": "I'll send it by tomorrow.",
+    "uz": "Ertagacha yuboraman."
+   },
+   {
+    "en": "Can you double-check it?",
+    "uz": "Yana bir tekshirib ko'rasizmi?"
+   },
+   {
+    "en": "Thanks for your patience.",
+    "uz": "Sabr qilganingiz uchun rahmat."
+   }
+  ],
+  [
+   {
+    "en": "I've made up my mind.",
+    "uz": "Qarorimni qildim."
+   },
+   {
+    "en": "I changed my mind.",
+    "uz": "Fikrimni o'zgartirdim."
+   },
+   {
+    "en": "It's now or never.",
+    "uz": "Hozir bo'lmasa, hech qachon."
+   },
+   {
+    "en": "Let's give it a shot.",
+    "uz": "Bir urinib ko'raylik."
+   },
+   {
+    "en": "What do you think?",
+    "uz": "Sen nima deysan?"
+   }
+  ],
+  [
+   {
+    "en": "I have to go.",
+    "uz": "Ketishim kerak."
+   },
+   {
+    "en": "Take care!",
+    "uz": "O'zingni ehtiyot qil!"
+   },
+   {
+    "en": "Catch you later!",
+    "uz": "Keyin ko'rishamiz!"
+   },
+   {
+    "en": "Have a nice day!",
+    "uz": "Kuningiz yaxshi o'tsin!"
+   },
+   {
+    "en": "It was great talking to you.",
+    "uz": "Suhbatlashganimdan xursand bo'ldim."
+   }
   ]
+ ]
 }

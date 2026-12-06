@@ -5,22 +5,27 @@
   "phrases": [
     {
       "en": "How's it going?",
+      "talaffuz": "hauz it gouing",
       "uz": "Ishlar qalay?"
     },
     {
       "en": "Long time no see!",
+      "talaffuz": "long taym nou si",
       "uz": "Ko'rishmaganimizga ancha bo'ldi!"
     },
     {
       "en": "Nice to meet you.",
+      "talaffuz": "nays tu mit yu",
       "uz": "Tanishganimdan xursandman."
     },
     {
       "en": "What do you do for a living?",
+      "talaffuz": "uot du yu du for e living",
       "uz": "Nima ish qilasiz?"
     },
     {
       "en": "I'm on my way.",
+      "talaffuz": "aym on may uey",
       "uz": "Yo'ldaman, kelyapman."
     }
   ]

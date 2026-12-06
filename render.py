@@ -95,48 +95,56 @@ def chiz(kun):
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
 
-    # Tarjima: oq + urg'u rangi aralashmasi, to'liq yorqin (o'qilishi oson)
-    uz_rang = tuple(int(255 * 0.55 + c * 0.45) for c in accent) + (255,)
+    # Tarjima: deyarli oq, to'liq yorqin; talaffuz esa urg'u rangida
+    uz_rang = (236, 238, 245, 255)
 
     f_head = font("SemiBold", 34)
     f_num = font("SemiBold", 36)
-    f_en = font("Bold", 78)
-    f_uz = font("Medium", 58)
-
-    left, num_w, right = 110, 92, 110
+    left, num_w, right = 110, 92, 100
     text_x = left + num_w
     max_w = W - text_x - right
-
-    # Bloklarni o'lchab olamiz
-    bloklar = []
-    for p in iboralar:
-        en = wrap(d, en_typo(p["en"]), f_en, max_w)
-        uz = wrap(d, uz_typo(p["uz"]), f_uz, max_w)
-        h = len(en) * 94 + 18 + len(uz) * 74
-        bloklar.append((en, uz, h))
-    gap = 84
     head_h = 120
-    total = head_h + sum(b[2] for b in bloklar) + gap * (len(bloklar) - 1)
+    band_top, band_bottom = 960, 2470  # soat/vidjetlar ostidan, pastki tugmalargacha
 
-    # Soat ostidagi bo'sh joydan pastgacha bo'lgan oraliqda markazlash
-    band_top, band_bottom = 980, 2420
-    y = max(band_top, band_top + (band_bottom - band_top - total) // 2)
+    # Matn sig'maguncha shriftni biroz kichraytiramiz
+    for k in [1.0, 0.95, 0.9, 0.85, 0.8, 0.75]:
+        s_en, s_pr, s_uz = int(76 * k), int(46 * k), int(56 * k)
+        l_en, l_pr, l_uz = int(s_en * 1.2), int(s_pr * 1.3), int(s_uz * 1.28)
+        f_en, f_pr, f_uz = font("Bold", s_en), font("Regular", s_pr), font("Medium", s_uz)
+        gap = int(70 * k)
+        bloklar = []
+        for p in iboralar:
+            en = wrap(d, en_typo(p["en"]), f_en, max_w)
+            pr = wrap(d, f"[{p['talaffuz']}]", f_pr, max_w) if p.get("talaffuz") else []
+            uz = wrap(d, uz_typo(p["uz"]), f_uz, max_w)
+            h = len(en) * l_en + (len(pr) * l_pr + 6 if pr else 0) + 12 + len(uz) * l_uz
+            bloklar.append((en, pr, uz, h))
+        total = head_h + sum(b[3] for b in bloklar) + gap * (len(bloklar) - 1)
+        if total <= band_bottom - band_top:
+            break
+
+    y = band_top + max(0, (band_bottom - band_top - total) // 2)
 
     sarlavha = f"{kun.day}-{OYLAR[kun.month - 1]}  ·  bugungi 5 ibora".upper()
     tracked(d, (left, y), sarlavha, f_head, accent + (255,), 5)
     d.line([(left, y + 66), (left + 90, y + 66)], fill=accent + (255,), width=4)
     y += head_h
 
-    for i, (en, uz, h) in enumerate(bloklar, 1):
-        d.text((left, y + 18), f"{i:02d}", font=f_num, fill=accent + (230,))
+    for i, (en, pr, uz, h) in enumerate(bloklar, 1):
+        d.text((left, y + int(l_en * 0.2)), f"{i:02d}", font=f_num, fill=accent + (230,))
         yy = y
         for line in en:
             d.text((text_x, yy), line, font=f_en, fill=(255, 255, 255, 255))
-            yy += 94
-        yy += 18
+            yy += l_en
+        if pr:
+            yy += 6
+            for line in pr:
+                d.text((text_x, yy), line, font=f_pr, fill=accent + (255,))
+                yy += l_pr
+        yy += 12
         for line in uz:
             d.text((text_x, yy), line, font=f_uz, fill=uz_rang)
-            yy += 74
+            yy += l_uz
         y += h + gap
 
     img = Image.alpha_composite(img, layer).convert("RGB")

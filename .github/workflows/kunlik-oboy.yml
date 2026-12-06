@@ -1,0 +1,41 @@
+name: Kunlik oboy
+
+on:
+  schedule:
+    - cron: "5 19 * * *"   # 00:05 Toshkent vaqti
+    - cron: "5 23 * * *"   # 04:05 Toshkent vaqti (zaxira)
+  push:
+    paths:
+      - phrases.json
+      - render.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oboy
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python render.py
+      - name: Saqlash
+        run: |
+          git config user.name "oboy-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wallpaper.png today.json
+          if git diff --cached --quiet; then
+            echo "O'zgarish yo'q"
+          else
+            git commit -m "Oboy: $(TZ=Asia/Tashkent date +%F)"
+            git pull --rebase
+            git push
+          fi

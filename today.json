@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "day_index": 1,
+  "total_days": 30,
+  "phrases": [
+    {
+      "en": "How's it going?",
+      "uz": "Ishlar qalay?"
+    },
+    {
+      "en": "Long time no see!",
+      "uz": "Ko'rishmaganimizga ancha bo'ldi!"
+    },
+    {
+      "en": "Nice to meet you.",
+      "uz": "Tanishganimdan xursandman."
+    },
+    {
+      "en": "What do you do for a living?",
+      "uz": "Nima ish qilasiz?"
+    },
+    {
+      "en": "I'm on my way.",
+      "uz": "Yo'ldaman, kelyapman."
+    }
+  ]
+}

@@ -2,8 +2,9 @@ name: Kunlik oboy
 
 on:
   schedule:
-    - cron: "5 19 * * *"   # 00:05 Toshkent vaqti
-    - cron: "5 23 * * *"   # 04:05 Toshkent vaqti (zaxira)
+    # Har soatda tekshiradi: GitHub ba'zan rejadagi ishga tushirishni o'tkazib yuboradi.
+    # Sana o'zgarmagan bo'lsa hech narsa commit qilinmaydi.
+    - cron: "17 * * * *"
   push:
     paths:
       - phrases.json

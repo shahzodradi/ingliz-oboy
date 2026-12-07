@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-06",
-  "day_index": 1,
+  "date": "2026-12-07",
+  "day_index": 2,
   "total_days": 30,
   "phrases": [
     {
-      "en": "How's it going?",
-      "talaffuz": "hauz it gouing",
-      "uz": "Ishlar qalay?"
+      "en": "Let's get started.",
+      "talaffuz": "lets get startid",
+      "uz": "Qani, boshladik."
     },
     {
-      "en": "Long time no see!",
-      "talaffuz": "long taym nou si",
-      "uz": "Ko'rishmaganimizga ancha bo'ldi!"
+      "en": "I'll get back to you.",
+      "talaffuz": "ayl get bek tu yu",
+      "uz": "Sizga keyinroq javob beraman."
     },
     {
-      "en": "Nice to meet you.",
-      "talaffuz": "nays tu mit yu",
-      "uz": "Tanishganimdan xursandman."
+      "en": "Can you give me a hand?",
+      "talaffuz": "ken yu giv mi e hend",
+      "uz": "Yordamlashib yuborasizmi?"
     },
     {
-      "en": "What do you do for a living?",
-      "talaffuz": "uot du yu du for e living",
-      "uz": "Nima ish qilasiz?"
+      "en": "I'm running late.",
+      "talaffuz": "aym raning leyt",
+      "uz": "Kechikyapman."
     },
     {
-      "en": "I'm on my way.",
-      "talaffuz": "aym on may uey",
-      "uz": "Yo'ldaman, kelyapman."
+      "en": "It's up to you.",
+      "talaffuz": "its ap tu yu",
+      "uz": "O'zingiz hal qiling."
     }
   ]
 }

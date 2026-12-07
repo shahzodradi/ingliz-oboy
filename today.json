@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-07",
-  "day_index": 2,
+  "date": "2026-12-08",
+  "day_index": 3,
   "total_days": 30,
   "phrases": [
     {
-      "en": "Let's get started.",
-      "talaffuz": "lets get startid",
-      "uz": "Qani, boshladik."
+      "en": "I can't wait!",
+      "talaffuz": "ay kent ueyt",
+      "uz": "Sabrim chidamayapti!"
     },
     {
-      "en": "I'll get back to you.",
-      "talaffuz": "ayl get bek tu yu",
-      "uz": "Sizga keyinroq javob beraman."
+      "en": "That makes sense.",
+      "talaffuz": "zet meyks sens",
+      "uz": "Bu mantiqan to'g'ri."
     },
     {
-      "en": "Can you give me a hand?",
-      "talaffuz": "ken yu giv mi e hend",
-      "uz": "Yordamlashib yuborasizmi?"
+      "en": "I'm fed up with it.",
+      "talaffuz": "aym fed ap uiz it",
+      "uz": "Bundan jonimga tegdi."
     },
     {
-      "en": "I'm running late.",
-      "talaffuz": "aym raning leyt",
-      "uz": "Kechikyapman."
+      "en": "Take it easy.",
+      "talaffuz": "teyk it izi",
+      "uz": "Xotirjam bo'ling."
     },
     {
-      "en": "It's up to you.",
-      "talaffuz": "its ap tu yu",
-      "uz": "O'zingiz hal qiling."
+      "en": "Don't worry about it.",
+      "talaffuz": "dont uari ebaut it",
+      "uz": "Bunga qayg'urmang."
     }
   ]
 }

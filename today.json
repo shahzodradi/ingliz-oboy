@@ -28,5 +28,32 @@
       "talaffuz": "dont uari ebaut it",
       "uz": "Bunga qayg'urmang."
     }
+  ],
+  "review": [
+    {
+      "en": "Can you give me a hand?",
+      "talaffuz": "ken yu giv mi e hend",
+      "uz": "Yordamlashib yuborasizmi?"
+    },
+    {
+      "en": "I'm running late.",
+      "talaffuz": "aym raning leyt",
+      "uz": "Kechikyapman."
+    },
+    {
+      "en": "It's up to you.",
+      "talaffuz": "its ap tu yu",
+      "uz": "O'zingiz hal qiling."
+    },
+    {
+      "en": "Let's get started.",
+      "talaffuz": "lets get startid",
+      "uz": "Qani, boshladik."
+    },
+    {
+      "en": "I'll get back to you.",
+      "talaffuz": "ayl get bek tu yu",
+      "uz": "Sizga keyinroq javob beraman."
+    }
   ]
 }

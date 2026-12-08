@@ -1,5 +1,8 @@
 """Har kuni 5 ta inglizcha ibora yozilgan qulf ekrani oboyini chizadi.
 
+Pastida "Takrorlash" bo'limi: oldingi kunlardagi iboralar oraliqli takrorlash
+tartibida (1, 3, 7, 14, 30 kun oldin o'rganilganlar) qayta chiqadi.
+
 Ishlatish:
   python render.py               # bugungi (Toshkent vaqti) oboy -> wallpaper.png
   python render.py 2026-12-10    # ma'lum bir kun uchun
@@ -66,16 +69,51 @@ def tracked(draw, xy, text, fnt, fill, spacing):
         x += draw.textlength(ch, font=fnt) + spacing
 
 
+TAKROR_ORALIQ = [1, 3, 7, 14, 30]  # necha kun oldingi iboralar qaytariladi
+TAKROR_SONI = 5
+
+
 def bugungi_iboralar(kun):
     data = json.loads((ROOT / "phrases.json").read_text(encoding="utf-8"))
     start = date.fromisoformat(data["start_date"])
     days = data["days"]
-    idx = (kun - start).days % len(days)
-    return idx, len(days), days[idx]
+    n = (kun - start).days
+    idx = n % len(days)
+    return idx, len(days), days[idx], takror_iboralar(days, n)
+
+
+def takror_iboralar(days, n):
+    """Oraliqli takrorlash: 1, 3, 7, 14, 30 kun oldingi kunlardan bittadan ibora.
+
+    Ibora raqami n % 5 bo'lgani uchun har bir kunning 5 ta iborasi shu 5 ta
+    oraliqda navbatma-navbat (har biri bir marta) qaytadi. Boshlanishda o'tgan
+    kunlar kam bo'lsa, bo'sh joylar oldingi kunlardagi boshqa iboralar bilan
+    to'ldiriladi.
+    """
+    L = len(days)
+    bugun = {p["en"].lower() for p in days[n % L]} if n >= 0 else set()
+    tanlov, korilgan = [], set(bugun)
+
+    def qosh(m, j):
+        kun_iboralari = days[m % L]
+        p = kun_iboralari[j % len(kun_iboralari)]
+        if p["en"].lower() not in korilgan:
+            korilgan.add(p["en"].lower())
+            tanlov.append(p)
+
+    for k in TAKROR_ORALIQ:
+        if n - k >= 0:
+            qosh(n - k, n)
+    for m in range(n - 1, max(-1, n - 31), -1):
+        for j in range(5):
+            if len(tanlov) >= TAKROR_SONI:
+                return tanlov
+            qosh(m, n + j)
+    return tanlov[:TAKROR_SONI]
 
 
 def chiz(kun):
-    idx, jami, iboralar = bugungi_iboralar(kun)
+    idx, jami, iboralar, takror = bugungi_iboralar(kun)
     top, bottom, accent = PALITRALAR[kun.weekday()]
 
     # Fon: vertikal gradient
@@ -106,12 +144,15 @@ def chiz(kun):
     head_h = 120
     band_top, band_bottom = 960, 2470  # soat/vidjetlar ostidan, pastki tugmalargacha
 
-    # Matn sig'maguncha shriftni biroz kichraytiramiz
-    for k in [1.0, 0.95, 0.9, 0.85, 0.8, 0.75]:
+    # Matn sig'maguncha shriftni biroz kichraytiramiz; baribir sig'masa,
+    # takrorlash qatorlari sonini kamaytiramiz
+    ks = [1.0, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.66, 0.63, 0.6]
+    variantlar = [(k, len(takror)) for k in ks] + [(ks[-1], m) for m in range(len(takror) - 1, -1, -1)]
+    for k, r_soni in variantlar:
         s_en, s_pr, s_uz = int(76 * k), int(46 * k), int(56 * k)
         l_en, l_pr, l_uz = int(s_en * 1.2), int(s_pr * 1.3), int(s_uz * 1.28)
         f_en, f_pr, f_uz = font("Bold", s_en), font("Regular", s_pr), font("Medium", s_uz)
-        gap = int(70 * k)
+        gap = int(70 * k) if not takror else int(52 * k)
         bloklar = []
         for p in iboralar:
             en = wrap(d, en_typo(p["en"]), f_en, max_w)
@@ -120,8 +161,29 @@ def chiz(kun):
             h = len(en) * l_en + (len(pr) * l_pr + 6 if pr else 0) + 12 + len(uz) * l_uz
             bloklar.append((en, pr, uz, h))
         total = head_h + sum(b[3] for b in bloklar) + gap * (len(bloklar) - 1)
+
+        # Takrorlash: har biri bir qator — inglizchasi va yonida tarjimasi
+        s_ren, s_ruz = max(int(48 * k), 40), max(int(42 * k), 35)
+        l_r = int(s_ren * 1.25)
+        f_ren, f_ruz = font("SemiBold", s_ren), font("Regular", s_ruz)
+        r_gap = max(int(22 * k), 14)
+        r_bloklar = []
+        for p in takror[:r_soni]:
+            en_t, uz_t = en_typo(p["en"]), uz_typo(p["uz"])
+            bir = d.textlength(en_t + "   " + uz_t, font=f_ren)
+            if bir <= max_w:
+                qatorlar = [(en_t, uz_t)]
+            else:
+                qatorlar = [(l, None) for l in wrap(d, en_t, f_ren, max_w)]
+                qatorlar += [(None, l) for l in wrap(d, uz_t, f_ruz, max_w)]
+            r_bloklar.append(qatorlar)
+        r_head = int(80 * k) + 100 if r_bloklar else 0
+        r_total = r_head + sum(len(q) * l_r for q in r_bloklar) + r_gap * max(0, len(r_bloklar) - 1)
+        total += r_total
         if total <= band_bottom - band_top:
             break
+    takror = takror[:r_soni]
+    print(f"  shrift: {k}, takrorlash: {r_soni} ta, balandlik: {total}/{band_bottom - band_top}")
 
     y = band_top + max(0, (band_bottom - band_top - total) // 2)
 
@@ -147,8 +209,29 @@ def chiz(kun):
             yy += l_uz
         y += h + gap
 
+    if r_bloklar:
+        y += int(80 * k) - gap
+        tracked(d, (left, y), "TAKRORLASH", f_head, accent + (200,), 5)
+        d.line([(left, y + 60), (left + 90, y + 60)], fill=accent + (200,), width=4)
+        y += 100
+        r_uz_rang = (236, 238, 245, 175)
+        for qatorlar in r_bloklar:
+            nuqta_y = y + l_r // 2
+            d.ellipse((left + 4, nuqta_y - 7, left + 18, nuqta_y + 7), fill=accent + (200,))
+            for en_t, uz_t in qatorlar:
+                x = text_x
+                if en_t:
+                    d.text((x, y), en_t, font=f_ren, fill=(255, 255, 255, 235))
+                    x += d.textlength(en_t + "   ", font=f_ren)
+                if uz_t:
+                    # tarjima asosiy chiziqqa tekislanadi
+                    dy = f_ren.getmetrics()[0] - f_ruz.getmetrics()[0] if en_t else 0
+                    d.text((x, y + dy), uz_t, font=f_ruz, fill=r_uz_rang)
+                y += l_r
+            y += r_gap
+
     img = Image.alpha_composite(img, layer).convert("RGB")
-    return img, idx, jami, iboralar
+    return img, idx, jami, iboralar, takror
 
 
 def main():
@@ -156,11 +239,12 @@ def main():
         kun = date.fromisoformat(sys.argv[1])
     else:
         kun = datetime.now(TASHKENT).date()
-    img, idx, jami, iboralar = chiz(kun)
+    img, idx, jami, iboralar, takror = chiz(kun)
     out = ROOT / "wallpaper.png"
     img.save(out, optimize=True)
     (ROOT / "today.json").write_text(json.dumps(
-        {"date": kun.isoformat(), "day_index": idx + 1, "total_days": jami, "phrases": iboralar},
+        {"date": kun.isoformat(), "day_index": idx + 1, "total_days": jami, "phrases": iboralar,
+         "review": takror},
         ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{kun}: {idx + 1}/{jami}-kun -> {out}")
 

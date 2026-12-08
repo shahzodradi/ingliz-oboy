@@ -1,8 +1,50 @@
 {
-  "date": "2026-12-08",
-  "day_index": 3,
+  "date": "2026-12-09",
+  "day_index": 4,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "Could you say that again?",
+      "talaffuz": "kud yu sey zet egen",
+      "uz": "Yana bir bor aytib yuborolmaysizmi?"
+    },
+    {
+      "en": "What do you mean?",
+      "talaffuz": "uot du yu min",
+      "uz": "Nima demoqchisiz?"
+    },
+    {
+      "en": "Do you mind if I sit here?",
+      "talaffuz": "du yu maynd if ay sit hir",
+      "uz": "Shu yerga o'tirsam maylimi?"
+    },
+    {
+      "en": "Let me think about it.",
+      "talaffuz": "let mi sink ebaut it",
+      "uz": "O'ylab ko'ray."
+    },
+    {
+      "en": "Sorry to bother you.",
+      "talaffuz": "sori tu bozer yu",
+      "uz": "Bezovta qilganim uchun uzr."
+    }
+  ],
+  "review": [
+    {
+      "en": "Take it easy.",
+      "talaffuz": "teyk it izi",
+      "uz": "Xotirjam bo'ling."
+    },
+    {
+      "en": "What do you do for a living?",
+      "talaffuz": "uot du yu du for e living",
+      "uz": "Nima ish qilasiz?"
+    },
+    {
+      "en": "Don't worry about it.",
+      "talaffuz": "dont uari ebaut it",
+      "uz": "Bunga qayg'urmang."
+    },
     {
       "en": "I can't wait!",
       "talaffuz": "ay kent ueyt",
@@ -12,48 +54,6 @@
       "en": "That makes sense.",
       "talaffuz": "zet meyks sens",
       "uz": "Bu mantiqan to'g'ri."
-    },
-    {
-      "en": "I'm fed up with it.",
-      "talaffuz": "aym fed ap uiz it",
-      "uz": "Bundan jonimga tegdi."
-    },
-    {
-      "en": "Take it easy.",
-      "talaffuz": "teyk it izi",
-      "uz": "Xotirjam bo'ling."
-    },
-    {
-      "en": "Don't worry about it.",
-      "talaffuz": "dont uari ebaut it",
-      "uz": "Bunga qayg'urmang."
-    }
-  ],
-  "review": [
-    {
-      "en": "Can you give me a hand?",
-      "talaffuz": "ken yu giv mi e hend",
-      "uz": "Yordamlashib yuborasizmi?"
-    },
-    {
-      "en": "I'm running late.",
-      "talaffuz": "aym raning leyt",
-      "uz": "Kechikyapman."
-    },
-    {
-      "en": "It's up to you.",
-      "talaffuz": "its ap tu yu",
-      "uz": "O'zingiz hal qiling."
-    },
-    {
-      "en": "Let's get started.",
-      "talaffuz": "lets get startid",
-      "uz": "Qani, boshladik."
-    },
-    {
-      "en": "I'll get back to you.",
-      "talaffuz": "ayl get bek tu yu",
-      "uz": "Sizga keyinroq javob beraman."
     }
   ]
 }

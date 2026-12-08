@@ -810,6 +810,195 @@
     "talaffuz": "it uoz greyt toking tu yu",
     "uz": "Suhbatlashganimdan xursand bo'ldim."
    }
+  ],
+  [
+   {
+    "en": "I'm in a meeting.",
+    "talaffuz": "aym in e miting",
+    "uz": "Hozir majlisdaman."
+   },
+   {
+    "en": "Can we talk later?",
+    "talaffuz": "ken ui tok leyter",
+    "uz": "Keyinroq gaplashsak bo'ladimi?"
+   },
+   {
+    "en": "I'm working from home today.",
+    "talaffuz": "aym uorking from houm tudey",
+    "uz": "Bugun uydan ishlayapman."
+   },
+   {
+    "en": "I need a day off.",
+    "talaffuz": "ay nid e dey of",
+    "uz": "Menga bir kun dam olish kerak."
+   },
+   {
+    "en": "Let's take a break.",
+    "talaffuz": "lets teyk e breyk",
+    "uz": "Biroz tanaffus qilaylik."
+   }
+  ],
+  [
+   {
+    "en": "Do you have this in black?",
+    "talaffuz": "du yu hev zis in blek",
+    "uz": "Buning qorasi bormi?"
+   },
+   {
+    "en": "Can I try it on?",
+    "talaffuz": "ken ay tray it on",
+    "uz": "Kiyib ko'rsam bo'ladimi?"
+   },
+   {
+    "en": "It doesn't fit me.",
+    "talaffuz": "it dazent fit mi",
+    "uz": "Bu menga to'g'ri kelmayapti."
+   },
+   {
+    "en": "Is there a discount?",
+    "talaffuz": "iz zer e diskaunt",
+    "uz": "Chegirma bormi?"
+   },
+   {
+    "en": "I'll take it.",
+    "talaffuz": "ayl teyk it",
+    "uz": "Shuni olaman."
+   }
+  ],
+  [
+   {
+    "en": "I'd like to check in.",
+    "talaffuz": "ayd layk tu chek in",
+    "uz": "Ro'yxatdan o'tmoqchi edim."
+   },
+   {
+    "en": "Where is the bathroom?",
+    "talaffuz": "uer iz ze basrum",
+    "uz": "Hojatxona qayerda?"
+   },
+   {
+    "en": "My flight is delayed.",
+    "talaffuz": "may flayt iz dileyd",
+    "uz": "Reysim kechikyapti."
+   },
+   {
+    "en": "Can you call a taxi for me?",
+    "talaffuz": "ken yu kol e teksi for mi",
+    "uz": "Menga taksi chaqirib bera olasizmi?"
+   },
+   {
+    "en": "How long does it take?",
+    "talaffuz": "hau long daz it teyk",
+    "uz": "Qancha vaqt ketadi?"
+   }
+  ],
+  [
+   {
+    "en": "I'm so happy for you!",
+    "talaffuz": "aym sou hepi for yu",
+    "uz": "Sen uchun juda xursandman!"
+   },
+   {
+    "en": "I'm a bit nervous.",
+    "talaffuz": "aym e bit nervas",
+    "uz": "Biroz hayajondaman."
+   },
+   {
+    "en": "I'm bored.",
+    "talaffuz": "aym bord",
+    "uz": "Zerikdim."
+   },
+   {
+    "en": "That's so sweet of you.",
+    "talaffuz": "zets sou suit ov yu",
+    "uz": "Juda mehribonsiz-da."
+   },
+   {
+    "en": "I miss you.",
+    "talaffuz": "ay mis yu",
+    "uz": "Seni sog'indim."
+   }
+  ],
+  [
+   {
+    "en": "What's for dinner?",
+    "talaffuz": "uots for diner",
+    "uz": "Kechki ovqatga nima bor?"
+   },
+   {
+    "en": "I'm full.",
+    "talaffuz": "aym ful",
+    "uz": "To'ydim."
+   },
+   {
+    "en": "Can you pass the salt?",
+    "talaffuz": "ken yu pes ze solt",
+    "uz": "Tuzni uzatib yuborasizmi?"
+   },
+   {
+    "en": "Help yourself.",
+    "talaffuz": "help yorself",
+    "uz": "Bemalol oling."
+   },
+   {
+    "en": "I'll make some tea.",
+    "talaffuz": "ayl meyk sam ti",
+    "uz": "Choy qo'yib beraman."
+   }
+  ],
+  [
+   {
+    "en": "Can I ask you something?",
+    "talaffuz": "ken ay esk yu samsing",
+    "uz": "Bir narsa so'rasam maylimi?"
+   },
+   {
+    "en": "Do me a favor.",
+    "talaffuz": "du mi e feyvor",
+    "uz": "Bir yaxshilik qilib yubor."
+   },
+   {
+    "en": "I owe you one.",
+    "talaffuz": "ay ou yu uan",
+    "uz": "Sendan qarzdor bo'ldim."
+   },
+   {
+    "en": "No problem.",
+    "talaffuz": "nou problem",
+    "uz": "Hech gap emas."
+   },
+   {
+    "en": "Let me know.",
+    "talaffuz": "let mi nou",
+    "uz": "Menga xabar ber."
+   }
+  ],
+  [
+   {
+    "en": "Which bus goes downtown?",
+    "talaffuz": "uich bas gouz dauntaun",
+    "uz": "Qaysi avtobus markazga boradi?"
+   },
+   {
+    "en": "Is this seat taken?",
+    "talaffuz": "iz zis sit teykn",
+    "uz": "Bu joy bandmi?"
+   },
+   {
+    "en": "Can you stop here, please?",
+    "talaffuz": "ken yu stop hiyr pliz",
+    "uz": "Shu yerda to'xtating, iltimos."
+   },
+   {
+    "en": "Go straight ahead.",
+    "talaffuz": "gou streyt ehed",
+    "uz": "To'g'riga yuring."
+   },
+   {
+    "en": "It's just around the corner.",
+    "talaffuz": "its jast eraund ze korner",
+    "uz": "Shu yaqinda, muyulishda."
+   }
   ]
  ]
 }

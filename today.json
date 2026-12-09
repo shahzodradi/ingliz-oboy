@@ -1,8 +1,45 @@
 {
-  "date": "2026-12-09",
-  "day_index": 4,
+  "date": "2026-12-10",
+  "day_index": 5,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "I overslept today.",
+      "talaffuz": "ay ouverslept tudey",
+      "uz": "Bugun uxlab qolibman."
+    },
+    {
+      "en": "I'm starving.",
+      "talaffuz": "aym starving",
+      "uz": "Qornim juda och."
+    },
+    {
+      "en": "Let's grab a coffee.",
+      "talaffuz": "lets greb e kofi",
+      "uz": "Qahva ichib kelaylik."
+    },
+    {
+      "en": "I'm exhausted.",
+      "talaffuz": "aym igzostid",
+      "uz": "Juda charchadim."
+    },
+    {
+      "en": "Make yourself at home.",
+      "talaffuz": "meyk yorself et houm",
+      "uz": "O'z uyingizdagidek bo'ling."
+    }
+  ],
+  "review": [
+    {
+      "en": "Sorry to bother you.",
+      "talaffuz": "sori tu bozer yu",
+      "uz": "Bezovta qilganim uchun uzr."
+    },
+    {
+      "en": "It's up to you.",
+      "talaffuz": "its ap tu yu",
+      "uz": "O'zingiz hal qiling."
+    },
     {
       "en": "Could you say that again?",
       "talaffuz": "kud yu sey zet egen",
@@ -12,48 +49,6 @@
       "en": "What do you mean?",
       "talaffuz": "uot du yu min",
       "uz": "Nima demoqchisiz?"
-    },
-    {
-      "en": "Do you mind if I sit here?",
-      "talaffuz": "du yu maynd if ay sit hir",
-      "uz": "Shu yerga o'tirsam maylimi?"
-    },
-    {
-      "en": "Let me think about it.",
-      "talaffuz": "let mi sink ebaut it",
-      "uz": "O'ylab ko'ray."
-    },
-    {
-      "en": "Sorry to bother you.",
-      "talaffuz": "sori tu bozer yu",
-      "uz": "Bezovta qilganim uchun uzr."
-    }
-  ],
-  "review": [
-    {
-      "en": "Take it easy.",
-      "talaffuz": "teyk it izi",
-      "uz": "Xotirjam bo'ling."
-    },
-    {
-      "en": "What do you do for a living?",
-      "talaffuz": "uot du yu du for e living",
-      "uz": "Nima ish qilasiz?"
-    },
-    {
-      "en": "Don't worry about it.",
-      "talaffuz": "dont uari ebaut it",
-      "uz": "Bunga qayg'urmang."
-    },
-    {
-      "en": "I can't wait!",
-      "talaffuz": "ay kent ueyt",
-      "uz": "Sabrim chidamayapti!"
-    },
-    {
-      "en": "That makes sense.",
-      "talaffuz": "zet meyks sens",
-      "uz": "Bu mantiqan to'g'ri."
     }
   ]
 }

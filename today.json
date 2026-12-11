@@ -1,12 +1,44 @@
 {
-  "date": "2026-12-10",
-  "day_index": 5,
+  "date": "2026-12-11",
+  "day_index": 6,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "In my opinion...",
+      "talaffuz": "in may opinyen",
+      "uz": "Menimcha..."
+    },
+    {
+      "en": "I totally agree.",
+      "talaffuz": "ay toutali egri",
+      "uz": "To'liq qo'shilaman."
+    },
+    {
+      "en": "I'm not so sure.",
+      "talaffuz": "aym not sou shur",
+      "uz": "Unchalik ishonchim komil emas."
+    },
+    {
+      "en": "That's a good point.",
+      "talaffuz": "zets e gud poynt",
+      "uz": "To'g'ri aytdingiz."
+    },
+    {
+      "en": "It's worth a try.",
+      "talaffuz": "its uors e tray",
+      "uz": "Sinab ko'rishga arziydi."
+    }
+  ],
+  "review": [
     {
       "en": "I overslept today.",
       "talaffuz": "ay ouverslept tudey",
       "uz": "Bugun uxlab qolibman."
+    },
+    {
+      "en": "I can't wait!",
+      "talaffuz": "ay kent ueyt",
+      "uz": "Sabrim chidamayapti!"
     },
     {
       "en": "I'm starving.",
@@ -22,33 +54,6 @@
       "en": "I'm exhausted.",
       "talaffuz": "aym igzostid",
       "uz": "Juda charchadim."
-    },
-    {
-      "en": "Make yourself at home.",
-      "talaffuz": "meyk yorself et houm",
-      "uz": "O'z uyingizdagidek bo'ling."
-    }
-  ],
-  "review": [
-    {
-      "en": "Sorry to bother you.",
-      "talaffuz": "sori tu bozer yu",
-      "uz": "Bezovta qilganim uchun uzr."
-    },
-    {
-      "en": "It's up to you.",
-      "talaffuz": "its ap tu yu",
-      "uz": "O'zingiz hal qiling."
-    },
-    {
-      "en": "Could you say that again?",
-      "talaffuz": "kud yu sey zet egen",
-      "uz": "Yana bir bor aytib yuborolmaysizmi?"
-    },
-    {
-      "en": "What do you mean?",
-      "talaffuz": "uot du yu min",
-      "uz": "Nima demoqchisiz?"
     }
   ]
 }

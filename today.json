@@ -1,17 +1,44 @@
 {
-  "date": "2026-12-11",
-  "day_index": 6,
+  "date": "2026-12-12",
+  "day_index": 7,
   "total_days": 37,
   "phrases": [
     {
-      "en": "In my opinion...",
-      "talaffuz": "in may opinyen",
-      "uz": "Menimcha..."
+      "en": "I practice every day.",
+      "talaffuz": "ay prektis evri dey",
+      "uz": "Har kuni mashq qilaman."
     },
+    {
+      "en": "I'm getting better at it.",
+      "talaffuz": "aym geting beter et it",
+      "uz": "Borgan sari yaxshi chiqyapti."
+    },
+    {
+      "en": "Step by step.",
+      "talaffuz": "step bay step",
+      "uz": "Qadamma-qadam."
+    },
+    {
+      "en": "Never give up.",
+      "talaffuz": "never giv ap",
+      "uz": "Hech qachon taslim bo'lma."
+    },
+    {
+      "en": "Keep it up!",
+      "talaffuz": "kip it ap",
+      "uz": "Shunday davom et!"
+    }
+  ],
+  "review": [
     {
       "en": "I totally agree.",
       "talaffuz": "ay toutali egri",
       "uz": "To'liq qo'shilaman."
+    },
+    {
+      "en": "What do you mean?",
+      "talaffuz": "uot du yu min",
+      "uz": "Nima demoqchisiz?"
     },
     {
       "en": "I'm not so sure.",
@@ -27,33 +54,6 @@
       "en": "It's worth a try.",
       "talaffuz": "its uors e tray",
       "uz": "Sinab ko'rishga arziydi."
-    }
-  ],
-  "review": [
-    {
-      "en": "I overslept today.",
-      "talaffuz": "ay ouverslept tudey",
-      "uz": "Bugun uxlab qolibman."
-    },
-    {
-      "en": "I can't wait!",
-      "talaffuz": "ay kent ueyt",
-      "uz": "Sabrim chidamayapti!"
-    },
-    {
-      "en": "I'm starving.",
-      "talaffuz": "aym starving",
-      "uz": "Qornim juda och."
-    },
-    {
-      "en": "Let's grab a coffee.",
-      "talaffuz": "lets greb e kofi",
-      "uz": "Qahva ichib kelaylik."
-    },
-    {
-      "en": "I'm exhausted.",
-      "talaffuz": "aym igzostid",
-      "uz": "Juda charchadim."
     }
   ]
 }

@@ -1,22 +1,49 @@
 {
-  "date": "2026-12-12",
-  "day_index": 7,
+  "date": "2026-12-13",
+  "day_index": 8,
   "total_days": 37,
   "phrases": [
     {
-      "en": "I practice every day.",
-      "talaffuz": "ay prektis evri dey",
-      "uz": "Har kuni mashq qilaman."
+      "en": "Can I call you back?",
+      "talaffuz": "ken ay kol yu bek",
+      "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
     },
     {
-      "en": "I'm getting better at it.",
-      "talaffuz": "aym geting beter et it",
-      "uz": "Borgan sari yaxshi chiqyapti."
+      "en": "I'll text you later.",
+      "talaffuz": "ayl tekst yu leyter",
+      "uz": "Keyinroq yozaman."
     },
+    {
+      "en": "You're breaking up.",
+      "talaffuz": "yor breyking ap",
+      "uz": "Ovozingiz uzilib qolyapti."
+    },
+    {
+      "en": "Hold on a second.",
+      "talaffuz": "hould on e sekend",
+      "uz": "Bir soniya kuting."
+    },
+    {
+      "en": "Keep in touch!",
+      "talaffuz": "kip in tach",
+      "uz": "Aloqani uzmaylik!"
+    }
+  ],
+  "review": [
     {
       "en": "Step by step.",
       "talaffuz": "step bay step",
       "uz": "Qadamma-qadam."
+    },
+    {
+      "en": "Let's grab a coffee.",
+      "talaffuz": "lets greb e kofi",
+      "uz": "Qahva ichib kelaylik."
+    },
+    {
+      "en": "Nice to meet you.",
+      "talaffuz": "nays tu mit yu",
+      "uz": "Tanishganimdan xursandman."
     },
     {
       "en": "Never give up.",
@@ -27,33 +54,6 @@
       "en": "Keep it up!",
       "talaffuz": "kip it ap",
       "uz": "Shunday davom et!"
-    }
-  ],
-  "review": [
-    {
-      "en": "I totally agree.",
-      "talaffuz": "ay toutali egri",
-      "uz": "To'liq qo'shilaman."
-    },
-    {
-      "en": "What do you mean?",
-      "talaffuz": "uot du yu min",
-      "uz": "Nima demoqchisiz?"
-    },
-    {
-      "en": "I'm not so sure.",
-      "talaffuz": "aym not sou shur",
-      "uz": "Unchalik ishonchim komil emas."
-    },
-    {
-      "en": "That's a good point.",
-      "talaffuz": "zets e gud poynt",
-      "uz": "To'g'ri aytdingiz."
-    },
-    {
-      "en": "It's worth a try.",
-      "talaffuz": "its uors e tray",
-      "uz": "Sinab ko'rishga arziydi."
     }
   ]
 }

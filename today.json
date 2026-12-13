@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-13",
-  "day_index": 8,
+  "date": "2026-12-14",
+  "day_index": 9,
   "total_days": 37,
   "phrases": [
     {
-      "en": "Can I call you back?",
-      "talaffuz": "ken ay kol yu bek",
-      "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
+      "en": "How much is it?",
+      "talaffuz": "hau mach iz it",
+      "uz": "Bu qancha turadi?"
     },
     {
-      "en": "I'll text you later.",
-      "talaffuz": "ayl tekst yu leyter",
-      "uz": "Keyinroq yozaman."
+      "en": "It's too expensive.",
+      "talaffuz": "its tu ikspensiv",
+      "uz": "Bu juda qimmat."
     },
     {
-      "en": "You're breaking up.",
-      "talaffuz": "yor breyking ap",
-      "uz": "Ovozingiz uzilib qolyapti."
+      "en": "Can I pay by card?",
+      "talaffuz": "ken ay pey bay kard",
+      "uz": "Karta bilan to'lasam bo'ladimi?"
     },
+    {
+      "en": "I'm just looking.",
+      "talaffuz": "aym jast luking",
+      "uz": "Shunchaki ko'ryapman."
+    },
+    {
+      "en": "Keep the change.",
+      "talaffuz": "kip ze cheynj",
+      "uz": "Qaytimi sizga."
+    }
+  ],
+  "review": [
     {
       "en": "Hold on a second.",
       "talaffuz": "hould on e sekend",
       "uz": "Bir soniya kuting."
     },
     {
+      "en": "That's a good point.",
+      "talaffuz": "zets e gud poynt",
+      "uz": "To'g'ri aytdingiz."
+    },
+    {
+      "en": "I'm running late.",
+      "talaffuz": "aym raning leyt",
+      "uz": "Kechikyapman."
+    },
+    {
       "en": "Keep in touch!",
       "talaffuz": "kip in tach",
       "uz": "Aloqani uzmaylik!"
-    }
-  ],
-  "review": [
-    {
-      "en": "Step by step.",
-      "talaffuz": "step bay step",
-      "uz": "Qadamma-qadam."
     },
     {
-      "en": "Let's grab a coffee.",
-      "talaffuz": "lets greb e kofi",
-      "uz": "Qahva ichib kelaylik."
-    },
-    {
-      "en": "Nice to meet you.",
-      "talaffuz": "nays tu mit yu",
-      "uz": "Tanishganimdan xursandman."
-    },
-    {
-      "en": "Never give up.",
-      "talaffuz": "never giv ap",
-      "uz": "Hech qachon taslim bo'lma."
-    },
-    {
-      "en": "Keep it up!",
-      "talaffuz": "kip it ap",
-      "uz": "Shunday davom et!"
+      "en": "Can I call you back?",
+      "talaffuz": "ken ay kol yu bek",
+      "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
     }
   ]
 }

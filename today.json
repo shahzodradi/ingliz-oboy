@@ -1,8 +1,50 @@
 {
-  "date": "2026-12-14",
-  "day_index": 9,
+  "date": "2026-12-15",
+  "day_index": 10,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "Where is the nearest metro?",
+      "talaffuz": "uer iz ze nirist metrou",
+      "uz": "Eng yaqin metro qayerda?"
+    },
+    {
+      "en": "Is it far from here?",
+      "talaffuz": "iz it far from hir",
+      "uz": "Bu yerdan uzoqmi?"
+    },
+    {
+      "en": "I'm lost.",
+      "talaffuz": "aym lost",
+      "uz": "Adashib qoldim."
+    },
+    {
+      "en": "Could you show me on the map?",
+      "talaffuz": "kud yu shou mi on ze mep",
+      "uz": "Xaritada ko'rsatib yuborolmaysizmi?"
+    },
+    {
+      "en": "Have a safe trip!",
+      "talaffuz": "hev e seyf trip",
+      "uz": "Oq yo'l!"
+    }
+  ],
+  "review": [
+    {
+      "en": "Keep the change.",
+      "talaffuz": "kip ze cheynj",
+      "uz": "Qaytimi sizga."
+    },
+    {
+      "en": "Keep it up!",
+      "talaffuz": "kip it ap",
+      "uz": "Shunday davom et!"
+    },
+    {
+      "en": "Don't worry about it.",
+      "talaffuz": "dont uari ebaut it",
+      "uz": "Bunga qayg'urmang."
+    },
     {
       "en": "How much is it?",
       "talaffuz": "hau mach iz it",
@@ -12,48 +54,6 @@
       "en": "It's too expensive.",
       "talaffuz": "its tu ikspensiv",
       "uz": "Bu juda qimmat."
-    },
-    {
-      "en": "Can I pay by card?",
-      "talaffuz": "ken ay pey bay kard",
-      "uz": "Karta bilan to'lasam bo'ladimi?"
-    },
-    {
-      "en": "I'm just looking.",
-      "talaffuz": "aym jast luking",
-      "uz": "Shunchaki ko'ryapman."
-    },
-    {
-      "en": "Keep the change.",
-      "talaffuz": "kip ze cheynj",
-      "uz": "Qaytimi sizga."
-    }
-  ],
-  "review": [
-    {
-      "en": "Hold on a second.",
-      "talaffuz": "hould on e sekend",
-      "uz": "Bir soniya kuting."
-    },
-    {
-      "en": "That's a good point.",
-      "talaffuz": "zets e gud poynt",
-      "uz": "To'g'ri aytdingiz."
-    },
-    {
-      "en": "I'm running late.",
-      "talaffuz": "aym raning leyt",
-      "uz": "Kechikyapman."
-    },
-    {
-      "en": "Keep in touch!",
-      "talaffuz": "kip in tach",
-      "uz": "Aloqani uzmaylik!"
-    },
-    {
-      "en": "Can I call you back?",
-      "talaffuz": "ken ay kol yu bek",
-      "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
     }
   ]
 }

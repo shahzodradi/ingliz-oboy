@@ -1,17 +1,49 @@
 {
-  "date": "2026-12-16",
-  "day_index": 11,
+  "date": "2026-12-17",
+  "day_index": 12,
   "total_days": 37,
   "phrases": [
     {
-      "en": "I'm on it.",
-      "talaffuz": "aym on it",
-      "uz": "Hozir shug'ullanyapman."
+      "en": "What are you up to?",
+      "talaffuz": "uot ar yu ap tu",
+      "uz": "Nima qilyapsan?"
     },
+    {
+      "en": "Are you free tonight?",
+      "talaffuz": "ar yu fri tunayt",
+      "uz": "Bugun kechqurun bo'shmisan?"
+    },
+    {
+      "en": "Count me in!",
+      "talaffuz": "kaunt mi in",
+      "uz": "Men ham qo'shilaman!"
+    },
+    {
+      "en": "Where are you?",
+      "talaffuz": "uer ar yu",
+      "uz": "Qayerdasan?"
+    },
+    {
+      "en": "Never mind.",
+      "talaffuz": "never maynd",
+      "uz": "Mayli, hechqisi yo'q."
+    }
+  ],
+  "review": [
     {
       "en": "Let's keep it simple.",
       "talaffuz": "lets kip it simpl",
       "uz": "Oddiyroq qilaylik."
+    },
+    {
+      "en": "It's too expensive.",
+      "talaffuz": "its tu ikspensiv",
+      "uz": "Bu juda qimmat."
+    },
+    {
+      "en": "I'm starving.",
+      "talaffuz": "aym starving",
+      "uz": "Qornim juda och."
     },
     {
       "en": "We're running out of time.",
@@ -22,28 +54,6 @@
       "en": "Good job!",
       "talaffuz": "gud job",
       "uz": "Barakalla, zo'r ish!"
-    },
-    {
-      "en": "I'm done.",
-      "talaffuz": "aym dan",
-      "uz": "Tugatdim."
-    }
-  ],
-  "review": [
-    {
-      "en": "Where is the nearest metro?",
-      "talaffuz": "uer iz ze nirist metrou",
-      "uz": "Eng yaqin metro qayerda?"
-    },
-    {
-      "en": "Can I call you back?",
-      "talaffuz": "ken ay kol yu bek",
-      "uz": "Keyinroq o'zim qo'ng'iroq qilaymi?"
-    },
-    {
-      "en": "Could you say that again?",
-      "talaffuz": "kud yu sey zet egen",
-      "uz": "Yana bir bor aytib yuborolmaysizmi?"
     }
   ]
 }

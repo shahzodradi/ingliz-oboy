@@ -1,22 +1,49 @@
 {
-  "date": "2026-12-17",
-  "day_index": 12,
+  "date": "2026-12-18",
+  "day_index": 13,
   "total_days": 37,
   "phrases": [
     {
-      "en": "What are you up to?",
-      "talaffuz": "uot ar yu ap tu",
-      "uz": "Nima qilyapsan?"
+      "en": "What happened?",
+      "talaffuz": "uot hepend",
+      "uz": "Nima bo'ldi?"
     },
     {
-      "en": "Are you free tonight?",
-      "talaffuz": "ar yu fri tunayt",
-      "uz": "Bugun kechqurun bo'shmisan?"
+      "en": "Are you sure?",
+      "talaffuz": "ar yu shur",
+      "uz": "Aniqmi? Ishonchingiz komilmi?"
     },
+    {
+      "en": "Hurry up!",
+      "talaffuz": "hari ap",
+      "uz": "Tezroq bo'l!"
+    },
+    {
+      "en": "Be careful!",
+      "talaffuz": "bi kerful",
+      "uz": "Ehtiyot bo'l!"
+    },
+    {
+      "en": "Calm down.",
+      "talaffuz": "kam daun",
+      "uz": "Tinchlan."
+    }
+  ],
+  "review": [
     {
       "en": "Count me in!",
       "talaffuz": "kaunt mi in",
       "uz": "Men ham qo'shilaman!"
+    },
+    {
+      "en": "I'm lost.",
+      "talaffuz": "aym lost",
+      "uz": "Adashib qoldim."
+    },
+    {
+      "en": "I'm not so sure.",
+      "talaffuz": "aym not sou shur",
+      "uz": "Unchalik ishonchim komil emas."
     },
     {
       "en": "Where are you?",
@@ -27,33 +54,6 @@
       "en": "Never mind.",
       "talaffuz": "never maynd",
       "uz": "Mayli, hechqisi yo'q."
-    }
-  ],
-  "review": [
-    {
-      "en": "Let's keep it simple.",
-      "talaffuz": "lets kip it simpl",
-      "uz": "Oddiyroq qilaylik."
-    },
-    {
-      "en": "It's too expensive.",
-      "talaffuz": "its tu ikspensiv",
-      "uz": "Bu juda qimmat."
-    },
-    {
-      "en": "I'm starving.",
-      "talaffuz": "aym starving",
-      "uz": "Qornim juda och."
-    },
-    {
-      "en": "We're running out of time.",
-      "talaffuz": "uir raning aut ov taym",
-      "uz": "Vaqtimiz tugab qolyapti."
-    },
-    {
-      "en": "Good job!",
-      "talaffuz": "gud job",
-      "uz": "Barakalla, zo'r ish!"
     }
   ]
 }

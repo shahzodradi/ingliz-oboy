@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-18",
-  "day_index": 13,
+  "date": "2026-12-19",
+  "day_index": 14,
   "total_days": 37,
   "phrases": [
     {
-      "en": "What happened?",
-      "talaffuz": "uot hepend",
-      "uz": "Nima bo'ldi?"
+      "en": "I don't have time right now.",
+      "talaffuz": "ay dont hev taym rayt nau",
+      "uz": "Hozir vaqtim yo'q."
     },
     {
-      "en": "Are you sure?",
-      "talaffuz": "ar yu shur",
-      "uz": "Aniqmi? Ishonchingiz komilmi?"
+      "en": "See you in a bit.",
+      "talaffuz": "si yu in e bit",
+      "uz": "Hozir ko'rishamiz."
     },
     {
-      "en": "Hurry up!",
-      "talaffuz": "hari ap",
-      "uz": "Tezroq bo'l!"
+      "en": "What time is it?",
+      "talaffuz": "uot taym iz it",
+      "uz": "Soat necha bo'ldi?"
     },
+    {
+      "en": "Just in time.",
+      "talaffuz": "jast in taym",
+      "uz": "Aynan o'z vaqtida."
+    },
+    {
+      "en": "Time flies!",
+      "talaffuz": "taym flayz",
+      "uz": "Vaqt uchib o'tyapti!"
+    }
+  ],
+  "review": [
     {
       "en": "Be careful!",
       "talaffuz": "bi kerful",
       "uz": "Ehtiyot bo'l!"
     },
     {
+      "en": "Good job!",
+      "talaffuz": "gud job",
+      "uz": "Barakalla, zo'r ish!"
+    },
+    {
+      "en": "Never give up.",
+      "talaffuz": "never giv ap",
+      "uz": "Hech qachon taslim bo'lma."
+    },
+    {
       "en": "Calm down.",
       "talaffuz": "kam daun",
       "uz": "Tinchlan."
-    }
-  ],
-  "review": [
-    {
-      "en": "Count me in!",
-      "talaffuz": "kaunt mi in",
-      "uz": "Men ham qo'shilaman!"
     },
     {
-      "en": "I'm lost.",
-      "talaffuz": "aym lost",
-      "uz": "Adashib qoldim."
-    },
-    {
-      "en": "I'm not so sure.",
-      "talaffuz": "aym not sou shur",
-      "uz": "Unchalik ishonchim komil emas."
-    },
-    {
-      "en": "Where are you?",
-      "talaffuz": "uer ar yu",
-      "uz": "Qayerdasan?"
-    },
-    {
-      "en": "Never mind.",
-      "talaffuz": "never maynd",
-      "uz": "Mayli, hechqisi yo'q."
+      "en": "What happened?",
+      "talaffuz": "uot hepend",
+      "uz": "Nima bo'ldi?"
     }
   ]
 }

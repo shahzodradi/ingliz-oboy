@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-19",
-  "day_index": 14,
+  "date": "2026-12-20",
+  "day_index": 15,
   "total_days": 37,
   "phrases": [
     {
-      "en": "I don't have time right now.",
-      "talaffuz": "ay dont hev taym rayt nau",
-      "uz": "Hozir vaqtim yo'q."
+      "en": "No way!",
+      "talaffuz": "nou uey",
+      "uz": "Bo'lishi mumkin emas!"
     },
     {
-      "en": "See you in a bit.",
-      "talaffuz": "si yu in e bit",
-      "uz": "Hozir ko'rishamiz."
+      "en": "You're kidding!",
+      "talaffuz": "yor kiding",
+      "uz": "Hazillashyapsanmi!"
     },
     {
-      "en": "What time is it?",
-      "talaffuz": "uot taym iz it",
-      "uz": "Soat necha bo'ldi?"
+      "en": "That's awesome!",
+      "talaffuz": "zets osam",
+      "uz": "Zo'r-ku!"
     },
     {
-      "en": "Just in time.",
-      "talaffuz": "jast in taym",
-      "uz": "Aynan o'z vaqtida."
+      "en": "What a relief!",
+      "talaffuz": "uot e rilif",
+      "uz": "Yengil tortdim!"
     },
     {
-      "en": "Time flies!",
-      "talaffuz": "taym flayz",
-      "uz": "Vaqt uchib o'tyapti!"
+      "en": "Good for you!",
+      "talaffuz": "gud for yu",
+      "uz": "Sen uchun xursandman!"
     }
   ],
   "review": [
     {
-      "en": "Be careful!",
-      "talaffuz": "bi kerful",
-      "uz": "Ehtiyot bo'l!"
+      "en": "Time flies!",
+      "talaffuz": "taym flayz",
+      "uz": "Vaqt uchib o'tyapti!"
     },
     {
-      "en": "Good job!",
-      "talaffuz": "gud job",
-      "uz": "Barakalla, zo'r ish!"
+      "en": "Never mind.",
+      "talaffuz": "never maynd",
+      "uz": "Mayli, hechqisi yo'q."
     },
     {
-      "en": "Never give up.",
-      "talaffuz": "never giv ap",
-      "uz": "Hech qachon taslim bo'lma."
+      "en": "Keep in touch!",
+      "talaffuz": "kip in tach",
+      "uz": "Aloqani uzmaylik!"
     },
     {
-      "en": "Calm down.",
-      "talaffuz": "kam daun",
-      "uz": "Tinchlan."
+      "en": "I'm on my way.",
+      "talaffuz": "aym on may uey",
+      "uz": "Yo'ldaman, kelyapman."
     },
     {
-      "en": "What happened?",
-      "talaffuz": "uot hepend",
-      "uz": "Nima bo'ldi?"
+      "en": "I don't have time right now.",
+      "talaffuz": "ay dont hev taym rayt nau",
+      "uz": "Hozir vaqtim yo'q."
     }
   ]
 }

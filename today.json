@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-20",
-  "day_index": 15,
+  "date": "2026-12-21",
+  "day_index": 16,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "Can I see the menu, please?",
+      "talaffuz": "ken ay si ze menyu, pliz",
+      "uz": "Menyuni ko'rsam bo'ladimi?"
+    },
+    {
+      "en": "I'd like to order.",
+      "talaffuz": "ayd layk tu order",
+      "uz": "Buyurtma bermoqchiman."
+    },
+    {
+      "en": "What do you recommend?",
+      "talaffuz": "uot du yu rekomend",
+      "uz": "Nimani tavsiya qilasiz?"
+    },
+    {
+      "en": "Can we get the bill?",
+      "talaffuz": "ken ui get ze bil",
+      "uz": "Hisobni olib keling."
+    },
+    {
+      "en": "It's on me.",
+      "talaffuz": "its on mi",
+      "uz": "Bu safar men to'layman."
+    }
+  ],
+  "review": [
     {
       "en": "No way!",
       "talaffuz": "nou uey",
       "uz": "Bo'lishi mumkin emas!"
     },
     {
+      "en": "What happened?",
+      "talaffuz": "uot hepend",
+      "uz": "Nima bo'ldi?"
+    },
+    {
+      "en": "How much is it?",
+      "talaffuz": "hau mach iz it",
+      "uz": "Bu qancha turadi?"
+    },
+    {
+      "en": "Let's get started.",
+      "talaffuz": "lets get startid",
+      "uz": "Qani, boshladik."
+    },
+    {
       "en": "You're kidding!",
       "talaffuz": "yor kiding",
       "uz": "Hazillashyapsanmi!"
-    },
-    {
-      "en": "That's awesome!",
-      "talaffuz": "zets osam",
-      "uz": "Zo'r-ku!"
-    },
-    {
-      "en": "What a relief!",
-      "talaffuz": "uot e rilif",
-      "uz": "Yengil tortdim!"
-    },
-    {
-      "en": "Good for you!",
-      "talaffuz": "gud for yu",
-      "uz": "Sen uchun xursandman!"
-    }
-  ],
-  "review": [
-    {
-      "en": "Time flies!",
-      "talaffuz": "taym flayz",
-      "uz": "Vaqt uchib o'tyapti!"
-    },
-    {
-      "en": "Never mind.",
-      "talaffuz": "never maynd",
-      "uz": "Mayli, hechqisi yo'q."
-    },
-    {
-      "en": "Keep in touch!",
-      "talaffuz": "kip in tach",
-      "uz": "Aloqani uzmaylik!"
-    },
-    {
-      "en": "I'm on my way.",
-      "talaffuz": "aym on may uey",
-      "uz": "Yo'ldaman, kelyapman."
-    },
-    {
-      "en": "I don't have time right now.",
-      "talaffuz": "ay dont hev taym rayt nau",
-      "uz": "Hozir vaqtim yo'q."
     }
   ]
 }

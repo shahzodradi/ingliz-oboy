@@ -1,59 +1,54 @@
 {
-  "date": "2026-12-22",
-  "day_index": 17,
+  "date": "2026-12-23",
+  "day_index": 18,
   "total_days": 37,
   "phrases": [
     {
-      "en": "I'm not feeling well.",
-      "talaffuz": "aym not filing uel",
-      "uz": "O'zimni yaxshi his qilmayapman."
+      "en": "Sounds good to me.",
+      "talaffuz": "saundz gud tu mi",
+      "uz": "Menga ma'qul."
     },
     {
-      "en": "Get well soon!",
-      "talaffuz": "get uel sun",
-      "uz": "Tezroq tuzalib keting!"
+      "en": "Why not?",
+      "talaffuz": "uay not",
+      "uz": "Nega endi yo'q?"
     },
+    {
+      "en": "I'd rather not.",
+      "talaffuz": "ayd razer not",
+      "uz": "Yaxshisi, kerak emas."
+    },
+    {
+      "en": "I don't think so.",
+      "talaffuz": "ay dont sink sou",
+      "uz": "Menimcha, unday emas."
+    },
+    {
+      "en": "Fair enough.",
+      "talaffuz": "fer inaf",
+      "uz": "Mayli, to'g'ri."
+    }
+  ],
+  "review": [
     {
       "en": "I need some rest.",
       "talaffuz": "ay nid sam rest",
       "uz": "Biroz dam olishim kerak."
     },
     {
-      "en": "I'm in a good mood.",
-      "talaffuz": "aym in e gud mud",
-      "uz": "Kayfiyatim yaxshi."
+      "en": "That's awesome!",
+      "talaffuz": "zets osam",
+      "uz": "Zo'r-ku!"
     },
     {
-      "en": "Cheer up!",
-      "talaffuz": "chir ap",
-      "uz": "Boshingni ko'tar!"
-    }
-  ],
-  "review": [
-    {
-      "en": "I'd like to order.",
-      "talaffuz": "ayd layk tu order",
-      "uz": "Buyurtma bermoqchiman."
+      "en": "We're running out of time.",
+      "talaffuz": "uir raning aut ov taym",
+      "uz": "Vaqtimiz tugab qolyapti."
     },
     {
-      "en": "See you in a bit.",
-      "talaffuz": "si yu in e bit",
-      "uz": "Hozir ko'rishamiz."
-    },
-    {
-      "en": "Is it far from here?",
-      "talaffuz": "iz it far from hir",
-      "uz": "Bu yerdan uzoqmi?"
-    },
-    {
-      "en": "That makes sense.",
-      "talaffuz": "zet meyks sens",
-      "uz": "Bu mantiqan to'g'ri."
-    },
-    {
-      "en": "What do you recommend?",
-      "talaffuz": "uot du yu rekomend",
-      "uz": "Nimani tavsiya qilasiz?"
+      "en": "Do you mind if I sit here?",
+      "talaffuz": "du yu maynd if ay sit hir",
+      "uz": "Shu yerga o'tirsam maylimi?"
     }
   ]
 }

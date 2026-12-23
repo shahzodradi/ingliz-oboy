@@ -1,54 +1,59 @@
 {
-  "date": "2026-12-23",
-  "day_index": 18,
+  "date": "2026-12-24",
+  "day_index": 19,
   "total_days": 37,
   "phrases": [
     {
-      "en": "Sounds good to me.",
-      "talaffuz": "saundz gud tu mi",
-      "uz": "Menga ma'qul."
+      "en": "Where are you from?",
+      "talaffuz": "uer ar yu from",
+      "uz": "Qayerdansiz?"
     },
     {
-      "en": "Why not?",
-      "talaffuz": "uay not",
-      "uz": "Nega endi yo'q?"
+      "en": "Where do you live?",
+      "talaffuz": "uer du yu liv",
+      "uz": "Qayerda yashaysiz?"
     },
     {
-      "en": "I'd rather not.",
-      "talaffuz": "ayd razer not",
-      "uz": "Yaxshisi, kerak emas."
+      "en": "I live in Tashkent.",
+      "talaffuz": "ay liv in tashkent",
+      "uz": "Toshkentda yashayman."
     },
+    {
+      "en": "How old are you?",
+      "talaffuz": "hau ould ar yu",
+      "uz": "Necha yoshdasiz?"
+    },
+    {
+      "en": "I'm learning English.",
+      "talaffuz": "aym lerning inglish",
+      "uz": "Ingliz tilini o'rganyapman."
+    }
+  ],
+  "review": [
     {
       "en": "I don't think so.",
       "talaffuz": "ay dont sink sou",
       "uz": "Menimcha, unday emas."
     },
     {
+      "en": "Can we get the bill?",
+      "talaffuz": "ken ui get ze bil",
+      "uz": "Hisobni olib keling."
+    },
+    {
+      "en": "Where are you?",
+      "talaffuz": "uer ar yu",
+      "uz": "Qayerdasan?"
+    },
+    {
+      "en": "I'm exhausted.",
+      "talaffuz": "aym igzostid",
+      "uz": "Juda charchadim."
+    },
+    {
       "en": "Fair enough.",
       "talaffuz": "fer inaf",
       "uz": "Mayli, to'g'ri."
-    }
-  ],
-  "review": [
-    {
-      "en": "I need some rest.",
-      "talaffuz": "ay nid sam rest",
-      "uz": "Biroz dam olishim kerak."
-    },
-    {
-      "en": "That's awesome!",
-      "talaffuz": "zets osam",
-      "uz": "Zo'r-ku!"
-    },
-    {
-      "en": "We're running out of time.",
-      "talaffuz": "uir raning aut ov taym",
-      "uz": "Vaqtimiz tugab qolyapti."
-    },
-    {
-      "en": "Do you mind if I sit here?",
-      "talaffuz": "du yu maynd if ay sit hir",
-      "uz": "Shu yerga o'tirsam maylimi?"
     }
   ]
 }

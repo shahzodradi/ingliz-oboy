@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-24",
-  "day_index": 19,
+  "date": "2026-12-25",
+  "day_index": 20,
   "total_days": 37,
   "phrases": [
     {
-      "en": "Where are you from?",
-      "talaffuz": "uer ar yu from",
-      "uz": "Qayerdansiz?"
+      "en": "Of course!",
+      "talaffuz": "ov kors",
+      "uz": "Albatta!"
     },
     {
-      "en": "Where do you live?",
-      "talaffuz": "uer du yu liv",
-      "uz": "Qayerda yashaysiz?"
+      "en": "Me too.",
+      "talaffuz": "mi tu",
+      "uz": "Men ham."
     },
     {
-      "en": "I live in Tashkent.",
-      "talaffuz": "ay liv in tashkent",
-      "uz": "Toshkentda yashayman."
+      "en": "Not yet.",
+      "talaffuz": "not yet",
+      "uz": "Hali emas."
     },
     {
-      "en": "How old are you?",
-      "talaffuz": "hau ould ar yu",
-      "uz": "Necha yoshdasiz?"
+      "en": "Let's go!",
+      "talaffuz": "lets gou",
+      "uz": "Ketdik!"
     },
     {
-      "en": "I'm learning English.",
-      "talaffuz": "aym lerning inglish",
-      "uz": "Ingliz tilini o'rganyapman."
+      "en": "Wait for me.",
+      "talaffuz": "ueyt for mi",
+      "uz": "Meni kutib tur."
     }
   ],
   "review": [
     {
-      "en": "I don't think so.",
-      "talaffuz": "ay dont sink sou",
-      "uz": "Menimcha, unday emas."
+      "en": "I'm learning English.",
+      "talaffuz": "aym lerning inglish",
+      "uz": "Ingliz tilini o'rganyapman."
     },
     {
-      "en": "Can we get the bill?",
-      "talaffuz": "ken ui get ze bil",
-      "uz": "Hisobni olib keling."
+      "en": "Cheer up!",
+      "talaffuz": "chir ap",
+      "uz": "Boshingni ko'tar!"
     },
     {
-      "en": "Where are you?",
-      "talaffuz": "uer ar yu",
-      "uz": "Qayerdasan?"
+      "en": "Calm down.",
+      "talaffuz": "kam daun",
+      "uz": "Tinchlan."
     },
     {
-      "en": "I'm exhausted.",
-      "talaffuz": "aym igzostid",
-      "uz": "Juda charchadim."
+      "en": "It's worth a try.",
+      "talaffuz": "its uors e tray",
+      "uz": "Sinab ko'rishga arziydi."
     },
     {
-      "en": "Fair enough.",
-      "talaffuz": "fer inaf",
-      "uz": "Mayli, to'g'ri."
+      "en": "Where are you from?",
+      "talaffuz": "uer ar yu from",
+      "uz": "Qayerdansiz?"
     }
   ]
 }

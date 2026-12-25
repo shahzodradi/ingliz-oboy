@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-25",
-  "day_index": 20,
+  "date": "2026-12-26",
+  "day_index": 21,
   "total_days": 37,
   "phrases": [
+    {
+      "en": "What time works for you?",
+      "talaffuz": "uot taym uorks for yu",
+      "uz": "Sizga qaysi vaqt qulay?"
+    },
+    {
+      "en": "Let's meet at six.",
+      "talaffuz": "lets mit et siks",
+      "uz": "Soat oltida uchrashamiz."
+    },
+    {
+      "en": "Something came up.",
+      "talaffuz": "samsing keym ap",
+      "uz": "Bir ish chiqib qoldi."
+    },
+    {
+      "en": "Can we reschedule?",
+      "talaffuz": "ken ui riskejul",
+      "uz": "Boshqa vaqtga ko'chirsak bo'ladimi?"
+    },
+    {
+      "en": "I'll be there.",
+      "talaffuz": "ayl bi zer",
+      "uz": "Albatta boraman."
+    }
+  ],
+  "review": [
     {
       "en": "Of course!",
       "talaffuz": "ov kors",
       "uz": "Albatta!"
     },
     {
+      "en": "Sounds good to me.",
+      "talaffuz": "saundz gud tu mi",
+      "uz": "Menga ma'qul."
+    },
+    {
+      "en": "I don't have time right now.",
+      "talaffuz": "ay dont hev taym rayt nau",
+      "uz": "Hozir vaqtim yo'q."
+    },
+    {
+      "en": "I practice every day.",
+      "talaffuz": "ay prektis evri dey",
+      "uz": "Har kuni mashq qilaman."
+    },
+    {
       "en": "Me too.",
       "talaffuz": "mi tu",
       "uz": "Men ham."
-    },
-    {
-      "en": "Not yet.",
-      "talaffuz": "not yet",
-      "uz": "Hali emas."
-    },
-    {
-      "en": "Let's go!",
-      "talaffuz": "lets gou",
-      "uz": "Ketdik!"
-    },
-    {
-      "en": "Wait for me.",
-      "talaffuz": "ueyt for mi",
-      "uz": "Meni kutib tur."
-    }
-  ],
-  "review": [
-    {
-      "en": "I'm learning English.",
-      "talaffuz": "aym lerning inglish",
-      "uz": "Ingliz tilini o'rganyapman."
-    },
-    {
-      "en": "Cheer up!",
-      "talaffuz": "chir ap",
-      "uz": "Boshingni ko'tar!"
-    },
-    {
-      "en": "Calm down.",
-      "talaffuz": "kam daun",
-      "uz": "Tinchlan."
-    },
-    {
-      "en": "It's worth a try.",
-      "talaffuz": "its uors e tray",
-      "uz": "Sinab ko'rishga arziydi."
-    },
-    {
-      "en": "Where are you from?",
-      "talaffuz": "uer ar yu from",
-      "uz": "Qayerdansiz?"
     }
   ]
 }

@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-27",
-  "day_index": 22,
+  "date": "2026-12-28",
+  "day_index": 23,
   "total_days": 44,
   "phrases": [
     {
-      "en": "I really appreciate it.",
-      "talaffuz": "ay rili eprishieyt it",
-      "uz": "Bundan juda minnatdorman."
+      "en": "My phone is dead.",
+      "talaffuz": "may foun iz ded",
+      "uz": "Telefonimning quvvati tugadi."
     },
     {
-      "en": "Thanks a lot!",
-      "talaffuz": "senks e lot",
-      "uz": "Katta rahmat!"
+      "en": "What's the Wi-Fi password?",
+      "talaffuz": "uots ze uayfay pasuord",
+      "uz": "Wi-Fi paroli qanaqa?"
     },
+    {
+      "en": "Send me the link.",
+      "talaffuz": "send mi ze link",
+      "uz": "Havolani yuborib yubor."
+    },
+    {
+      "en": "It's not working.",
+      "talaffuz": "its not uorking",
+      "uz": "Bu ishlamayapti."
+    },
+    {
+      "en": "Let me check.",
+      "talaffuz": "let mi chek",
+      "uz": "Hozir tekshirib ko'ray."
+    }
+  ],
+  "review": [
     {
       "en": "My bad.",
       "talaffuz": "may bed",
       "uz": "Mening aybim."
     },
     {
+      "en": "Not yet.",
+      "talaffuz": "not yet",
+      "uz": "Hali emas."
+    },
+    {
+      "en": "What do you recommend?",
+      "talaffuz": "uot du yu rekomend",
+      "uz": "Nimani tavsiya qilasiz?"
+    },
+    {
+      "en": "Can I pay by card?",
+      "talaffuz": "ken ay pey bay kard",
+      "uz": "Karta bilan to'lasam bo'ladimi?"
+    },
+    {
       "en": "It won't happen again.",
       "talaffuz": "it uont hepen egen",
       "uz": "Boshqa takrorlanmaydi."
-    },
-    {
-      "en": "You're welcome.",
-      "talaffuz": "yor uelkam",
-      "uz": "Arzimaydi."
-    }
-  ],
-  "review": [
-    {
-      "en": "Let's meet at six.",
-      "talaffuz": "lets mit et siks",
-      "uz": "Soat oltida uchrashamiz."
-    },
-    {
-      "en": "Where do you live?",
-      "talaffuz": "uer du yu liv",
-      "uz": "Qayerda yashaysiz?"
-    },
-    {
-      "en": "You're kidding!",
-      "talaffuz": "yor kiding",
-      "uz": "Hazillashyapsanmi!"
-    },
-    {
-      "en": "I'll text you later.",
-      "talaffuz": "ayl tekst yu leyter",
-      "uz": "Keyinroq yozaman."
-    },
-    {
-      "en": "Something came up.",
-      "talaffuz": "samsing keym ap",
-      "uz": "Bir ish chiqib qoldi."
     }
   ]
 }

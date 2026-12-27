@@ -999,6 +999,195 @@
     "talaffuz": "its jast eraund ze korner",
     "uz": "Shu yaqinda, muyulishda."
    }
+  ],
+  [
+   {
+    "en": "I'm busy right now.",
+    "talaffuz": "aym bizi rayt nau",
+    "uz": "Hozir bandman."
+   },
+   {
+    "en": "I'll be right back.",
+    "talaffuz": "ayl bi rayt bek",
+    "uz": "Hozir qaytaman."
+   },
+   {
+    "en": "I'm almost done.",
+    "talaffuz": "aym olmoust dan",
+    "uz": "Deyarli tugatdim."
+   },
+   {
+    "en": "Any questions?",
+    "talaffuz": "eni kueschinz",
+    "uz": "Savollar bormi?"
+   },
+   {
+    "en": "Let's discuss it tomorrow.",
+    "talaffuz": "lets diskas it tumorou",
+    "uz": "Buni ertaga gaplashamiz."
+   }
+  ],
+  [
+   {
+    "en": "Where can I find milk?",
+    "talaffuz": "uer ken ay faynd milk",
+    "uz": "Sutni qayerdan topsam bo'ladi?"
+   },
+   {
+    "en": "Can I get a bag?",
+    "talaffuz": "ken ay get e beg",
+    "uz": "Paket bera olasizmi?"
+   },
+   {
+    "en": "Is it on sale?",
+    "talaffuz": "iz it on seyl",
+    "uz": "Bu chegirmadami?"
+   },
+   {
+    "en": "Cash or card?",
+    "talaffuz": "kesh or kard",
+    "uz": "Naqdmi yoki kartami?"
+   },
+   {
+    "en": "Where is the checkout?",
+    "talaffuz": "uer iz ze chekaut",
+    "uz": "Kassa qayerda?"
+   }
+  ],
+  [
+   {
+    "en": "Who's calling?",
+    "talaffuz": "huz koling",
+    "uz": "Kim qo'ng'iroq qilyapti?"
+   },
+   {
+    "en": "Sorry, I missed your call.",
+    "talaffuz": "sori ay mist yor kol",
+    "uz": "Kechirasiz, qo'ng'irog'ingizni ko'rmay qoldim."
+   },
+   {
+    "en": "Can you hear me?",
+    "talaffuz": "ken yu hiyr mi",
+    "uz": "Meni eshityapsizmi?"
+   },
+   {
+    "en": "My battery is low.",
+    "talaffuz": "may beteri iz lou",
+    "uz": "Telefonim zaryadi tugayapti."
+   },
+   {
+    "en": "Wrong number.",
+    "talaffuz": "rong nambar",
+    "uz": "Raqam xato tushdi."
+   }
+  ],
+  [
+   {
+    "en": "I'm really excited!",
+    "talaffuz": "aym rili iksaytid",
+    "uz": "Juda hayajondaman!"
+   },
+   {
+    "en": "I'm worried about you.",
+    "talaffuz": "aym uarid ebaut yu",
+    "uz": "Sendan xavotirdaman."
+   },
+   {
+    "en": "That's so annoying!",
+    "talaffuz": "zets sou enoying",
+    "uz": "Juda asabga tegadi!"
+   },
+   {
+    "en": "I feel much better.",
+    "talaffuz": "ay fil mach beter",
+    "uz": "Ancha yaxshi bo'lib qoldim."
+   },
+   {
+    "en": "I'm proud of you.",
+    "talaffuz": "aym praud ov yu",
+    "uz": "Sen bilan faxrlanaman."
+   }
+  ],
+  [
+   {
+    "en": "I'm here on vacation.",
+    "talaffuz": "aym hiyr on veykeyshn",
+    "uz": "Bu yerga dam olishga kelganman."
+   },
+   {
+    "en": "Can I see your passport?",
+    "talaffuz": "ken ay si yor pasport",
+    "uz": "Pasportingizni ko'rsam bo'ladimi?"
+   },
+   {
+    "en": "I'd like a window seat.",
+    "talaffuz": "ayd layk e uindou sit",
+    "uz": "Deraza yonidan joy bo'lsa."
+   },
+   {
+    "en": "Where can I change money?",
+    "talaffuz": "uer ken ay cheynj mani",
+    "uz": "Pulni qayerda almashtirsam bo'ladi?"
+   },
+   {
+    "en": "I lost my luggage.",
+    "talaffuz": "ay lost may lagij",
+    "uz": "Yukim yo'qolib qoldi."
+   }
+  ],
+  [
+   {
+    "en": "Can you open the window?",
+    "talaffuz": "ken yu oupen ze uindou",
+    "uz": "Derazani ochib yuborasizmi?"
+   },
+   {
+    "en": "Where are my keys?",
+    "talaffuz": "uer ar may kiz",
+    "uz": "Kalitlarim qayerda?"
+   },
+   {
+    "en": "The room is a mess.",
+    "talaffuz": "ze rum iz e mes",
+    "uz": "Xona ostin-ustun bo'lib yotibdi."
+   },
+   {
+    "en": "I'll clean it up.",
+    "talaffuz": "ayl klin it ap",
+    "uz": "Men yig'ishtirib qo'yaman."
+   },
+   {
+    "en": "Close the door, please.",
+    "talaffuz": "klouz ze dor pliz",
+    "uz": "Eshikni yopib qo'ying, iltimos."
+   }
+  ],
+  [
+   {
+    "en": "I have a headache.",
+    "talaffuz": "ay hev e hedeyk",
+    "uz": "Boshim og'riyapti."
+   },
+   {
+    "en": "I caught a cold.",
+    "talaffuz": "ay kot e kould",
+    "uz": "Shamollab qoldim."
+   },
+   {
+    "en": "Does it hurt?",
+    "talaffuz": "daz it hert",
+    "uz": "Og'riyaptimi?"
+   },
+   {
+    "en": "I feel dizzy.",
+    "talaffuz": "ay fil dizi",
+    "uz": "Boshim aylanyapti."
+   },
+   {
+    "en": "I need to see a doctor.",
+    "talaffuz": "ay nid tu si e doktor",
+    "uz": "Shifokorga borishim kerak."
+   }
   ]
  ]
 }

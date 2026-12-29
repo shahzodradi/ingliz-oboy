@@ -1,54 +1,59 @@
 {
-  "date": "2026-12-29",
-  "day_index": 24,
+  "date": "2026-12-30",
+  "day_index": 25,
   "total_days": 44,
   "phrases": [
     {
-      "en": "You can do it!",
-      "talaffuz": "yu ken du it",
-      "uz": "Sen uddalaysan!"
+      "en": "It's freezing today.",
+      "talaffuz": "its frizing tudey",
+      "uz": "Bugun qattiq sovuq."
     },
     {
-      "en": "Believe in yourself.",
-      "talaffuz": "biliv in yorself",
-      "uz": "O'zingga ishon."
+      "en": "It's pouring outside.",
+      "talaffuz": "its poring autsayd",
+      "uz": "Tashqarida jala quyyapti."
     },
     {
-      "en": "I'll do my best.",
-      "talaffuz": "ayl du may best",
-      "uz": "Qo'limdan kelganini qilaman."
+      "en": "What's the weather like?",
+      "talaffuz": "uots ze uezer layk",
+      "uz": "Havo qanaqa?"
     },
     {
-      "en": "Every day is a new chance.",
-      "talaffuz": "evri dey iz e nyu chens",
-      "uz": "Har bir kun — yangi imkoniyat."
+      "en": "It's getting dark.",
+      "talaffuz": "its geting dark",
+      "uz": "Qorong'i tushyapti."
     },
     {
-      "en": "Small steps every day.",
-      "talaffuz": "smol steps evri dey",
-      "uz": "Har kuni kichik qadamlar."
+      "en": "I love this weather.",
+      "talaffuz": "ay lav zis uezer",
+      "uz": "Bunaqa havoni yaxshi ko'raman."
     }
   ],
   "review": [
     {
-      "en": "It's not working.",
-      "talaffuz": "its not uorking",
-      "uz": "Bu ishlamayapti."
+      "en": "Small steps every day.",
+      "talaffuz": "smol steps evri dey",
+      "uz": "Har kuni kichik qadamlar."
     },
     {
-      "en": "Can we reschedule?",
-      "talaffuz": "ken ui riskejul",
-      "uz": "Boshqa vaqtga ko'chirsak bo'ladimi?"
+      "en": "You're welcome.",
+      "talaffuz": "yor uelkam",
+      "uz": "Arzimaydi."
     },
     {
-      "en": "I'm in a good mood.",
-      "talaffuz": "aym in e gud mud",
-      "uz": "Kayfiyatim yaxshi."
+      "en": "Fair enough.",
+      "talaffuz": "fer inaf",
+      "uz": "Mayli, to'g'ri."
     },
     {
-      "en": "Could you show me on the map?",
-      "talaffuz": "kud yu shou mi on ze mep",
-      "uz": "Xaritada ko'rsatib yuborolmaysizmi?"
+      "en": "I'm done.",
+      "talaffuz": "aym dan",
+      "uz": "Tugatdim."
+    },
+    {
+      "en": "You can do it!",
+      "talaffuz": "yu ken du it",
+      "uz": "Sen uddalaysan!"
     }
   ]
 }

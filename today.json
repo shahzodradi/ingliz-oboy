@@ -1,59 +1,54 @@
 {
-  "date": "2026-12-28",
-  "day_index": 23,
+  "date": "2026-12-29",
+  "day_index": 24,
   "total_days": 44,
   "phrases": [
     {
-      "en": "My phone is dead.",
-      "talaffuz": "may foun iz ded",
-      "uz": "Telefonimning quvvati tugadi."
+      "en": "You can do it!",
+      "talaffuz": "yu ken du it",
+      "uz": "Sen uddalaysan!"
     },
     {
-      "en": "What's the Wi-Fi password?",
-      "talaffuz": "uots ze uayfay pasuord",
-      "uz": "Wi-Fi paroli qanaqa?"
+      "en": "Believe in yourself.",
+      "talaffuz": "biliv in yorself",
+      "uz": "O'zingga ishon."
     },
     {
-      "en": "Send me the link.",
-      "talaffuz": "send mi ze link",
-      "uz": "Havolani yuborib yubor."
+      "en": "I'll do my best.",
+      "talaffuz": "ayl du may best",
+      "uz": "Qo'limdan kelganini qilaman."
     },
+    {
+      "en": "Every day is a new chance.",
+      "talaffuz": "evri dey iz e nyu chens",
+      "uz": "Har bir kun — yangi imkoniyat."
+    },
+    {
+      "en": "Small steps every day.",
+      "talaffuz": "smol steps evri dey",
+      "uz": "Har kuni kichik qadamlar."
+    }
+  ],
+  "review": [
     {
       "en": "It's not working.",
       "talaffuz": "its not uorking",
       "uz": "Bu ishlamayapti."
     },
     {
-      "en": "Let me check.",
-      "talaffuz": "let mi chek",
-      "uz": "Hozir tekshirib ko'ray."
-    }
-  ],
-  "review": [
-    {
-      "en": "My bad.",
-      "talaffuz": "may bed",
-      "uz": "Mening aybim."
+      "en": "Can we reschedule?",
+      "talaffuz": "ken ui riskejul",
+      "uz": "Boshqa vaqtga ko'chirsak bo'ladimi?"
     },
     {
-      "en": "Not yet.",
-      "talaffuz": "not yet",
-      "uz": "Hali emas."
+      "en": "I'm in a good mood.",
+      "talaffuz": "aym in e gud mud",
+      "uz": "Kayfiyatim yaxshi."
     },
     {
-      "en": "What do you recommend?",
-      "talaffuz": "uot du yu rekomend",
-      "uz": "Nimani tavsiya qilasiz?"
-    },
-    {
-      "en": "Can I pay by card?",
-      "talaffuz": "ken ay pey bay kard",
-      "uz": "Karta bilan to'lasam bo'ladimi?"
-    },
-    {
-      "en": "It won't happen again.",
-      "talaffuz": "it uont hepen egen",
-      "uz": "Boshqa takrorlanmaydi."
+      "en": "Could you show me on the map?",
+      "talaffuz": "kud yu shou mi on ze mep",
+      "uz": "Xaritada ko'rsatib yuborolmaysizmi?"
     }
   ]
 }

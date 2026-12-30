@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-30",
-  "day_index": 25,
+  "date": "2026-12-31",
+  "day_index": 26,
   "total_days": 44,
   "phrases": [
+    {
+      "en": "I got it.",
+      "talaffuz": "ay got it",
+      "uz": "Tushundim."
+    },
+    {
+      "en": "I didn't catch that.",
+      "talaffuz": "ay didnt kech zet",
+      "uz": "Eshitmay qoldim."
+    },
+    {
+      "en": "What does this word mean?",
+      "talaffuz": "uot daz zis uord min",
+      "uz": "Bu so'z nimani anglatadi?"
+    },
+    {
+      "en": "How do you say it in English?",
+      "talaffuz": "hau du yu sey it in inglish",
+      "uz": "Buni inglizcha qanday aytiladi?"
+    },
+    {
+      "en": "Could you speak more slowly?",
+      "talaffuz": "kud yu spik mor slouli",
+      "uz": "Sekinroq gapira olasizmi?"
+    }
+  ],
+  "review": [
     {
       "en": "It's freezing today.",
       "talaffuz": "its frizing tudey",
       "uz": "Bugun qattiq sovuq."
     },
     {
+      "en": "My phone is dead.",
+      "talaffuz": "may foun iz ded",
+      "uz": "Telefonimning quvvati tugadi."
+    },
+    {
+      "en": "Where are you from?",
+      "talaffuz": "uer ar yu from",
+      "uz": "Qayerdansiz?"
+    },
+    {
+      "en": "What are you up to?",
+      "talaffuz": "uot ar yu ap tu",
+      "uz": "Nima qilyapsan?"
+    },
+    {
       "en": "It's pouring outside.",
       "talaffuz": "its poring autsayd",
       "uz": "Tashqarida jala quyyapti."
-    },
-    {
-      "en": "What's the weather like?",
-      "talaffuz": "uots ze uezer layk",
-      "uz": "Havo qanaqa?"
-    },
-    {
-      "en": "It's getting dark.",
-      "talaffuz": "its geting dark",
-      "uz": "Qorong'i tushyapti."
-    },
-    {
-      "en": "I love this weather.",
-      "talaffuz": "ay lav zis uezer",
-      "uz": "Bunaqa havoni yaxshi ko'raman."
-    }
-  ],
-  "review": [
-    {
-      "en": "Small steps every day.",
-      "talaffuz": "smol steps evri dey",
-      "uz": "Har kuni kichik qadamlar."
-    },
-    {
-      "en": "You're welcome.",
-      "talaffuz": "yor uelkam",
-      "uz": "Arzimaydi."
-    },
-    {
-      "en": "Fair enough.",
-      "talaffuz": "fer inaf",
-      "uz": "Mayli, to'g'ri."
-    },
-    {
-      "en": "I'm done.",
-      "talaffuz": "aym dan",
-      "uz": "Tugatdim."
-    },
-    {
-      "en": "You can do it!",
-      "talaffuz": "yu ken du it",
-      "uz": "Sen uddalaysan!"
     }
   ]
 }

@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-31",
-  "day_index": 26,
+  "date": "2027-01-01",
+  "day_index": 27,
   "total_days": 44,
   "phrases": [
     {
-      "en": "I got it.",
-      "talaffuz": "ay got it",
-      "uz": "Tushundim."
+      "en": "I'm home!",
+      "talaffuz": "aym houm",
+      "uz": "Uyga keldim!"
     },
+    {
+      "en": "Dinner is ready.",
+      "talaffuz": "diner iz redi",
+      "uz": "Kechki ovqat tayyor."
+    },
+    {
+      "en": "Turn off the lights.",
+      "talaffuz": "tern of ze layts",
+      "uz": "Chiroqni o'chir."
+    },
+    {
+      "en": "I'll do the dishes.",
+      "talaffuz": "ayl du ze dishiz",
+      "uz": "Idishlarni men yuvaman."
+    },
+    {
+      "en": "Sleep tight!",
+      "talaffuz": "slip tayt",
+      "uz": "Yaxshi uxla!"
+    }
+  ],
+  "review": [
     {
       "en": "I didn't catch that.",
       "talaffuz": "ay didnt kech zet",
       "uz": "Eshitmay qoldim."
     },
     {
+      "en": "Believe in yourself.",
+      "talaffuz": "biliv in yorself",
+      "uz": "O'zingga ishon."
+    },
+    {
+      "en": "Me too.",
+      "talaffuz": "mi tu",
+      "uz": "Men ham."
+    },
+    {
+      "en": "Are you sure?",
+      "talaffuz": "ar yu shur",
+      "uz": "Aniqmi? Ishonchingiz komilmi?"
+    },
+    {
       "en": "What does this word mean?",
       "talaffuz": "uot daz zis uord min",
       "uz": "Bu so'z nimani anglatadi?"
-    },
-    {
-      "en": "How do you say it in English?",
-      "talaffuz": "hau du yu sey it in inglish",
-      "uz": "Buni inglizcha qanday aytiladi?"
-    },
-    {
-      "en": "Could you speak more slowly?",
-      "talaffuz": "kud yu spik mor slouli",
-      "uz": "Sekinroq gapira olasizmi?"
-    }
-  ],
-  "review": [
-    {
-      "en": "It's freezing today.",
-      "talaffuz": "its frizing tudey",
-      "uz": "Bugun qattiq sovuq."
-    },
-    {
-      "en": "My phone is dead.",
-      "talaffuz": "may foun iz ded",
-      "uz": "Telefonimning quvvati tugadi."
-    },
-    {
-      "en": "Where are you from?",
-      "talaffuz": "uer ar yu from",
-      "uz": "Qayerdansiz?"
-    },
-    {
-      "en": "What are you up to?",
-      "talaffuz": "uot ar yu ap tu",
-      "uz": "Nima qilyapsan?"
-    },
-    {
-      "en": "It's pouring outside.",
-      "talaffuz": "its poring autsayd",
-      "uz": "Tashqarida jala quyyapti."
     }
   ]
 }

@@ -1,59 +1,59 @@
 {
-  "date": "2027-01-01",
-  "day_index": 27,
+  "date": "2027-01-02",
+  "day_index": 28,
   "total_days": 44,
   "phrases": [
     {
-      "en": "I'm home!",
-      "talaffuz": "aym houm",
-      "uz": "Uyga keldim!"
+      "en": "Are you ready?",
+      "talaffuz": "ar yu redi",
+      "uz": "Tayyormisiz?"
     },
     {
-      "en": "Dinner is ready.",
-      "talaffuz": "diner iz redi",
-      "uz": "Kechki ovqat tayyor."
+      "en": "What's the deadline?",
+      "talaffuz": "uots ze dedlayn",
+      "uz": "Muddati qachon?"
     },
+    {
+      "en": "I'll send it by tomorrow.",
+      "talaffuz": "ayl send it bay tumorou",
+      "uz": "Ertagacha yuboraman."
+    },
+    {
+      "en": "Can you double-check it?",
+      "talaffuz": "ken yu dabl chek it",
+      "uz": "Yana bir tekshirib ko'rasizmi?"
+    },
+    {
+      "en": "Thanks for your patience.",
+      "talaffuz": "senks for yor peyshens",
+      "uz": "Sabr qilganingiz uchun rahmat."
+    }
+  ],
+  "review": [
     {
       "en": "Turn off the lights.",
       "talaffuz": "tern of ze layts",
       "uz": "Chiroqni o'chir."
     },
     {
+      "en": "What's the weather like?",
+      "talaffuz": "uots ze uezer layk",
+      "uz": "Havo qanaqa?"
+    },
+    {
+      "en": "Something came up.",
+      "talaffuz": "samsing keym ap",
+      "uz": "Bir ish chiqib qoldi."
+    },
+    {
+      "en": "What time is it?",
+      "talaffuz": "uot taym iz it",
+      "uz": "Soat necha bo'ldi?"
+    },
+    {
       "en": "I'll do the dishes.",
       "talaffuz": "ayl du ze dishiz",
       "uz": "Idishlarni men yuvaman."
-    },
-    {
-      "en": "Sleep tight!",
-      "talaffuz": "slip tayt",
-      "uz": "Yaxshi uxla!"
-    }
-  ],
-  "review": [
-    {
-      "en": "I didn't catch that.",
-      "talaffuz": "ay didnt kech zet",
-      "uz": "Eshitmay qoldim."
-    },
-    {
-      "en": "Believe in yourself.",
-      "talaffuz": "biliv in yorself",
-      "uz": "O'zingga ishon."
-    },
-    {
-      "en": "Me too.",
-      "talaffuz": "mi tu",
-      "uz": "Men ham."
-    },
-    {
-      "en": "Are you sure?",
-      "talaffuz": "ar yu shur",
-      "uz": "Aniqmi? Ishonchingiz komilmi?"
-    },
-    {
-      "en": "What does this word mean?",
-      "talaffuz": "uot daz zis uord min",
-      "uz": "Bu so'z nimani anglatadi?"
     }
   ]
 }
